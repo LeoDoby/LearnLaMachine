@@ -1,0 +1,801 @@
+model,dataset,clip,stem,sdr,bss_sdr
+mixture,musdb7,Al James - Schoolboy Facination,Vocals,-1.116,-0.873
+mixture,musdb7,Al James - Schoolboy Facination,Instrumental,1.116,0.873
+mixture,musdb7,AM Contra - Heart Peripheral,Vocals,-3.723,-3.479
+mixture,musdb7,AM Contra - Heart Peripheral,Instrumental,3.723,3.479
+mixture,musdb7,Angels In Amplifiers - I'm Alright,Vocals,-2.138,-1.479
+mixture,musdb7,Angels In Amplifiers - I'm Alright,Instrumental,2.138,1.479
+mixture,musdb7,Arise - Run Run Run,Vocals,-8.415,-7.923
+mixture,musdb7,Arise - Run Run Run,Instrumental,8.415,7.923
+mixture,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Vocals,-6.784,-8.975
+mixture,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,6.784,8.975
+mixture,musdb7,BKS - Bulldozer,Vocals,-6.033,-5.994
+mixture,musdb7,BKS - Bulldozer,Instrumental,6.033,5.994
+mixture,musdb7,BKS - Too Much,Vocals,-3.384,-3.482
+mixture,musdb7,BKS - Too Much,Instrumental,3.384,3.482
+mixture,musdb7,Bobby Nobody - Stitch Up,Vocals,-5.573,-6.271
+mixture,musdb7,Bobby Nobody - Stitch Up,Instrumental,5.573,6.271
+mixture,musdb7,Buitraker - Revo X,Vocals,-8.364,-8.235
+mixture,musdb7,Buitraker - Revo X,Instrumental,8.364,8.235
+mixture,musdb7,Carlos Gonzalez - A Place For Us,Vocals,0.018,0.270
+mixture,musdb7,Carlos Gonzalez - A Place For Us,Instrumental,-0.018,-0.270
+mixture,musdb7,Cristina Vane - So Easy,Vocals,-4.990,-4.502
+mixture,musdb7,Cristina Vane - So Easy,Instrumental,4.990,4.502
+mixture,musdb7,Detsky Sad - Walkie Talkie,Vocals,-1.887,-2.167
+mixture,musdb7,Detsky Sad - Walkie Talkie,Instrumental,1.887,2.167
+mixture,musdb7,Enda Reilly - Cur An Long Ag Seol,Vocals,-1.263,-1.117
+mixture,musdb7,Enda Reilly - Cur An Long Ag Seol,Instrumental,1.263,1.117
+mixture,musdb7,Forkupines - Semantics,Vocals,-3.243,-3.837
+mixture,musdb7,Forkupines - Semantics,Instrumental,3.243,3.837
+mixture,musdb7,Georgia Wonder - Siren,Vocals,-3.382,-3.275
+mixture,musdb7,Georgia Wonder - Siren,Instrumental,3.382,3.275
+mixture,musdb7,Girls Under Glass - We Feel Alright,Vocals,-4.534,-4.697
+mixture,musdb7,Girls Under Glass - We Feel Alright,Instrumental,4.534,4.697
+mixture,musdb7,Hollow Ground - Ill Fate,Vocals,-6.647,-6.045
+mixture,musdb7,Hollow Ground - Ill Fate,Instrumental,6.647,6.045
+mixture,musdb7,James Elder & Mark M Thompson - The English Actor,Vocals,-2.388,-3.658
+mixture,musdb7,James Elder & Mark M Thompson - The English Actor,Instrumental,2.388,3.658
+mixture,musdb7,Juliet's Rescue - Heartbeats,Vocals,-6.615,-6.388
+mixture,musdb7,Juliet's Rescue - Heartbeats,Instrumental,6.615,6.388
+mixture,musdb7,Little Chicago's Finest - My Own,Vocals,-4.925,-5.004
+mixture,musdb7,Little Chicago's Finest - My Own,Instrumental,4.925,5.004
+mixture,musdb7,Louis Cressy Band - Good Time,Vocals,-6.002,-5.717
+mixture,musdb7,Louis Cressy Band - Good Time,Instrumental,6.002,5.717
+mixture,musdb7,Lyndsey Ollard - Catching Up,Vocals,-0.948,-2.782
+mixture,musdb7,Lyndsey Ollard - Catching Up,Instrumental,0.948,2.782
+mixture,musdb7,M.E.R.C. Music - Knockout,Vocals,-2.687,-3.060
+mixture,musdb7,M.E.R.C. Music - Knockout,Instrumental,2.687,3.060
+mixture,musdb7,Moosmusic - Big Dummy Shake,Vocals,-3.036,-2.166
+mixture,musdb7,Moosmusic - Big Dummy Shake,Instrumental,3.036,2.166
+mixture,musdb7,Motor Tapes - Shore,Vocals,-11.300,-11.318
+mixture,musdb7,Motor Tapes - Shore,Instrumental,11.300,11.318
+mixture,musdb7,Mu - Too Bright,Vocals,-3.454,-2.539
+mixture,musdb7,Mu - Too Bright,Instrumental,3.454,2.539
+mixture,musdb7,Nerve 9 - Pray For The Rain,Vocals,-0.229,-0.996
+mixture,musdb7,Nerve 9 - Pray For The Rain,Instrumental,0.229,0.996
+mixture,musdb7,PR - Happy Daze,Vocals,-22.026,-40.015
+mixture,musdb7,PR - Happy Daze,Instrumental,22.026,40.015
+mixture,musdb7,PR - Oh No,Vocals,-22.179,-29.846
+mixture,musdb7,PR - Oh No,Instrumental,22.179,29.846
+mixture,musdb7,Punkdisco - Oral Hygiene,Vocals,-6.644,-5.647
+mixture,musdb7,Punkdisco - Oral Hygiene,Instrumental,6.644,5.647
+mixture,musdb7,Raft Monk - Tiring,Vocals,-5.332,-5.382
+mixture,musdb7,Raft Monk - Tiring,Instrumental,5.332,5.382
+mixture,musdb7,Sambasevam Shanmugam - Kaathaadi,Vocals,-1.854,-5.013
+mixture,musdb7,Sambasevam Shanmugam - Kaathaadi,Instrumental,1.854,5.013
+mixture,musdb7,Secretariat - Borderline,Vocals,-2.523,-1.294
+mixture,musdb7,Secretariat - Borderline,Instrumental,2.523,1.294
+mixture,musdb7,Secretariat - Over The Top,Vocals,-6.638,-5.808
+mixture,musdb7,Secretariat - Over The Top,Instrumental,6.638,5.808
+mixture,musdb7,Side Effects Project - Sing With Me,Vocals,-2.412,-2.862
+mixture,musdb7,Side Effects Project - Sing With Me,Instrumental,2.412,2.862
+mixture,musdb7,Signe Jakobsen - What Have You Done To Me,Vocals,-3.350,-3.170
+mixture,musdb7,Signe Jakobsen - What Have You Done To Me,Instrumental,3.350,3.170
+mixture,musdb7,Skelpolu - Resurrection,Vocals,-5.278,-5.586
+mixture,musdb7,Skelpolu - Resurrection,Instrumental,5.278,5.586
+mixture,musdb7,Speak Softly - Broken Man,Vocals,-9.657,-9.435
+mixture,musdb7,Speak Softly - Broken Man,Instrumental,9.657,9.435
+mixture,musdb7,Speak Softly - Like Horses,Vocals,-5.009,-5.779
+mixture,musdb7,Speak Softly - Like Horses,Instrumental,5.009,5.779
+mixture,musdb7,The Doppler Shift - Atrophy,Vocals,-4.643,-4.647
+mixture,musdb7,The Doppler Shift - Atrophy,Instrumental,4.643,4.647
+mixture,musdb7,The Easton Ellises (Baumi) - SDRNR,Vocals,-3.030,-3.331
+mixture,musdb7,The Easton Ellises (Baumi) - SDRNR,Instrumental,3.030,3.331
+mixture,musdb7,The Easton Ellises - Falcon 69,Vocals,-4.451,-4.574
+mixture,musdb7,The Easton Ellises - Falcon 69,Instrumental,4.451,4.574
+mixture,musdb7,The Long Wait - Dark Horses,Vocals,-3.753,-3.426
+mixture,musdb7,The Long Wait - Dark Horses,Instrumental,3.753,3.426
+mixture,musdb7,The Mountaineering Club - Mallory,Vocals,-7.068,-6.987
+mixture,musdb7,The Mountaineering Club - Mallory,Instrumental,7.068,6.987
+mixture,musdb7,The Sunshine Garcia Band - For I Am The Moon,Vocals,-3.959,-3.200
+mixture,musdb7,The Sunshine Garcia Band - For I Am The Moon,Instrumental,3.959,3.200
+mixture,musdb7,Timboz - Pony,Vocals,-8.853,-9.114
+mixture,musdb7,Timboz - Pony,Instrumental,8.853,9.114
+mixture,musdb7,Tom McKenzie - Directions,Vocals,-8.900,-9.368
+mixture,musdb7,Tom McKenzie - Directions,Instrumental,8.900,9.368
+mixture,musdb7,Triviul feat. The Fiend - Widow,Vocals,0.430,-0.019
+mixture,musdb7,Triviul feat. The Fiend - Widow,Instrumental,-0.430,0.019
+mixture,musdb7,We Fell From The Sky - Not You,Vocals,-7.494,-7.106
+mixture,musdb7,We Fell From The Sky - Not You,Instrumental,7.494,7.106
+mixture,musdb7,Zeno - Signs,Vocals,-2.248,-1.823
+mixture,musdb7,Zeno - Signs,Instrumental,2.248,1.823
+mixture,musdb7_phone,Al James - Schoolboy Facination,Vocals,1.974,2.269
+mixture,musdb7_phone,Al James - Schoolboy Facination,Instrumental,-1.974,-2.269
+mixture,musdb7_phone,AM Contra - Heart Peripheral,Vocals,7.910,8.334
+mixture,musdb7_phone,AM Contra - Heart Peripheral,Instrumental,-7.910,-8.334
+mixture,musdb7_phone,Angels In Amplifiers - I'm Alright,Vocals,0.461,1.112
+mixture,musdb7_phone,Angels In Amplifiers - I'm Alright,Instrumental,-0.461,-1.112
+mixture,musdb7_phone,Arise - Run Run Run,Vocals,-2.013,-1.334
+mixture,musdb7_phone,Arise - Run Run Run,Instrumental,2.013,1.334
+mixture,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Vocals,-0.822,-3.480
+mixture,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,0.822,3.480
+mixture,musdb7_phone,BKS - Bulldozer,Vocals,-1.805,-2.129
+mixture,musdb7_phone,BKS - Bulldozer,Instrumental,1.805,2.129
+mixture,musdb7_phone,BKS - Too Much,Vocals,3.843,4.142
+mixture,musdb7_phone,BKS - Too Much,Instrumental,-3.843,-4.142
+mixture,musdb7_phone,Bobby Nobody - Stitch Up,Vocals,-1.913,-2.846
+mixture,musdb7_phone,Bobby Nobody - Stitch Up,Instrumental,1.913,2.846
+mixture,musdb7_phone,Buitraker - Revo X,Vocals,-4.772,-4.366
+mixture,musdb7_phone,Buitraker - Revo X,Instrumental,4.772,4.366
+mixture,musdb7_phone,Carlos Gonzalez - A Place For Us,Vocals,2.126,1.782
+mixture,musdb7_phone,Carlos Gonzalez - A Place For Us,Instrumental,-2.126,-1.782
+mixture,musdb7_phone,Cristina Vane - So Easy,Vocals,6.267,6.105
+mixture,musdb7_phone,Cristina Vane - So Easy,Instrumental,-6.267,-6.105
+mixture,musdb7_phone,Detsky Sad - Walkie Talkie,Vocals,2.179,2.543
+mixture,musdb7_phone,Detsky Sad - Walkie Talkie,Instrumental,-2.179,-2.543
+mixture,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Vocals,3.427,3.624
+mixture,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Instrumental,-3.427,-3.624
+mixture,musdb7_phone,Forkupines - Semantics,Vocals,-1.072,-1.771
+mixture,musdb7_phone,Forkupines - Semantics,Instrumental,1.072,1.771
+mixture,musdb7_phone,Georgia Wonder - Siren,Vocals,-0.481,-0.213
+mixture,musdb7_phone,Georgia Wonder - Siren,Instrumental,0.481,0.213
+mixture,musdb7_phone,Girls Under Glass - We Feel Alright,Vocals,-1.997,-2.142
+mixture,musdb7_phone,Girls Under Glass - We Feel Alright,Instrumental,1.997,2.142
+mixture,musdb7_phone,Hollow Ground - Ill Fate,Vocals,1.148,1.099
+mixture,musdb7_phone,Hollow Ground - Ill Fate,Instrumental,-1.148,-1.099
+mixture,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Vocals,-0.556,-1.200
+mixture,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Instrumental,0.556,1.200
+mixture,musdb7_phone,Juliet's Rescue - Heartbeats,Vocals,1.083,1.053
+mixture,musdb7_phone,Juliet's Rescue - Heartbeats,Instrumental,-1.083,-1.053
+mixture,musdb7_phone,Little Chicago's Finest - My Own,Vocals,-1.347,-2.700
+mixture,musdb7_phone,Little Chicago's Finest - My Own,Instrumental,1.347,2.700
+mixture,musdb7_phone,Louis Cressy Band - Good Time,Vocals,-4.061,-3.532
+mixture,musdb7_phone,Louis Cressy Band - Good Time,Instrumental,4.061,3.532
+mixture,musdb7_phone,Lyndsey Ollard - Catching Up,Vocals,5.664,4.657
+mixture,musdb7_phone,Lyndsey Ollard - Catching Up,Instrumental,-5.664,-4.657
+mixture,musdb7_phone,M.E.R.C. Music - Knockout,Vocals,-0.466,-0.391
+mixture,musdb7_phone,M.E.R.C. Music - Knockout,Instrumental,0.466,0.391
+mixture,musdb7_phone,Moosmusic - Big Dummy Shake,Vocals,2.254,3.906
+mixture,musdb7_phone,Moosmusic - Big Dummy Shake,Instrumental,-2.254,-3.906
+mixture,musdb7_phone,Motor Tapes - Shore,Vocals,-9.536,-9.700
+mixture,musdb7_phone,Motor Tapes - Shore,Instrumental,9.536,9.700
+mixture,musdb7_phone,Mu - Too Bright,Vocals,4.957,5.357
+mixture,musdb7_phone,Mu - Too Bright,Instrumental,-4.957,-5.357
+mixture,musdb7_phone,Nerve 9 - Pray For The Rain,Vocals,3.622,4.002
+mixture,musdb7_phone,Nerve 9 - Pray For The Rain,Instrumental,-3.622,-4.002
+mixture,musdb7_phone,PR - Happy Daze,Vocals,-13.902,-31.357
+mixture,musdb7_phone,PR - Happy Daze,Instrumental,13.902,31.357
+mixture,musdb7_phone,PR - Oh No,Vocals,-14.350,-21.892
+mixture,musdb7_phone,PR - Oh No,Instrumental,14.350,21.892
+mixture,musdb7_phone,Punkdisco - Oral Hygiene,Vocals,2.051,3.254
+mixture,musdb7_phone,Punkdisco - Oral Hygiene,Instrumental,-2.051,-3.254
+mixture,musdb7_phone,Raft Monk - Tiring,Vocals,1.185,0.715
+mixture,musdb7_phone,Raft Monk - Tiring,Instrumental,-1.185,-0.715
+mixture,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Vocals,4.414,-0.090
+mixture,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Instrumental,-4.414,0.090
+mixture,musdb7_phone,Secretariat - Borderline,Vocals,-0.674,0.576
+mixture,musdb7_phone,Secretariat - Borderline,Instrumental,0.674,-0.576
+mixture,musdb7_phone,Secretariat - Over The Top,Vocals,-0.405,1.186
+mixture,musdb7_phone,Secretariat - Over The Top,Instrumental,0.405,-1.186
+mixture,musdb7_phone,Side Effects Project - Sing With Me,Vocals,4.729,4.714
+mixture,musdb7_phone,Side Effects Project - Sing With Me,Instrumental,-4.729,-4.714
+mixture,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Vocals,0.676,0.290
+mixture,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Instrumental,-0.676,-0.290
+mixture,musdb7_phone,Skelpolu - Resurrection,Vocals,2.318,1.948
+mixture,musdb7_phone,Skelpolu - Resurrection,Instrumental,-2.318,-1.948
+mixture,musdb7_phone,Speak Softly - Broken Man,Vocals,-3.638,-3.251
+mixture,musdb7_phone,Speak Softly - Broken Man,Instrumental,3.638,3.251
+mixture,musdb7_phone,Speak Softly - Like Horses,Vocals,-0.543,-0.980
+mixture,musdb7_phone,Speak Softly - Like Horses,Instrumental,0.543,0.980
+mixture,musdb7_phone,The Doppler Shift - Atrophy,Vocals,0.243,0.207
+mixture,musdb7_phone,The Doppler Shift - Atrophy,Instrumental,-0.243,-0.207
+mixture,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Vocals,1.718,1.615
+mixture,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Instrumental,-1.718,-1.615
+mixture,musdb7_phone,The Easton Ellises - Falcon 69,Vocals,-2.457,-2.347
+mixture,musdb7_phone,The Easton Ellises - Falcon 69,Instrumental,2.457,2.347
+mixture,musdb7_phone,The Long Wait - Dark Horses,Vocals,3.419,4.639
+mixture,musdb7_phone,The Long Wait - Dark Horses,Instrumental,-3.419,-4.639
+mixture,musdb7_phone,The Mountaineering Club - Mallory,Vocals,0.735,0.772
+mixture,musdb7_phone,The Mountaineering Club - Mallory,Instrumental,-0.735,-0.772
+mixture,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Vocals,2.115,2.025
+mixture,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Instrumental,-2.115,-2.025
+mixture,musdb7_phone,Timboz - Pony,Vocals,0.087,-0.403
+mixture,musdb7_phone,Timboz - Pony,Instrumental,-0.087,0.403
+mixture,musdb7_phone,Tom McKenzie - Directions,Vocals,-4.398,-4.701
+mixture,musdb7_phone,Tom McKenzie - Directions,Instrumental,4.398,4.701
+mixture,musdb7_phone,Triviul feat. The Fiend - Widow,Vocals,5.257,5.164
+mixture,musdb7_phone,Triviul feat. The Fiend - Widow,Instrumental,-5.257,-5.164
+mixture,musdb7_phone,We Fell From The Sky - Not You,Vocals,-4.111,-3.796
+mixture,musdb7_phone,We Fell From The Sky - Not You,Instrumental,4.111,3.796
+mixture,musdb7_phone,Zeno - Signs,Vocals,0.216,0.659
+mixture,musdb7_phone,Zeno - Signs,Instrumental,-0.216,-0.659
+Benchmark_CentreChannel,musdb7,Al James - Schoolboy Facination,Vocals,-0.462,-0.166
+Benchmark_CentreChannel,musdb7,Al James - Schoolboy Facination,Instrumental,0.655,0.626
+Benchmark_CentreChannel,musdb7,AM Contra - Heart Peripheral,Vocals,-3.378,-3.145
+Benchmark_CentreChannel,musdb7,AM Contra - Heart Peripheral,Instrumental,0.345,0.344
+Benchmark_CentreChannel,musdb7,Angels In Amplifiers - I'm Alright,Vocals,-1.540,-0.730
+Benchmark_CentreChannel,musdb7,Angels In Amplifiers - I'm Alright,Instrumental,0.598,0.808
+Benchmark_CentreChannel,musdb7,Arise - Run Run Run,Vocals,-8.058,-7.555
+Benchmark_CentreChannel,musdb7,Arise - Run Run Run,Instrumental,0.357,0.361
+Benchmark_CentreChannel,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Vocals,-6.596,-8.695
+Benchmark_CentreChannel,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,0.188,0.236
+Benchmark_CentreChannel,musdb7,BKS - Bulldozer,Vocals,-6.229,-6.200
+Benchmark_CentreChannel,musdb7,BKS - Bulldozer,Instrumental,-0.196,-0.206
+Benchmark_CentreChannel,musdb7,BKS - Too Much,Vocals,-2.800,-2.789
+Benchmark_CentreChannel,musdb7,BKS - Too Much,Instrumental,0.584,0.563
+Benchmark_CentreChannel,musdb7,Bobby Nobody - Stitch Up,Vocals,-5.557,-6.175
+Benchmark_CentreChannel,musdb7,Bobby Nobody - Stitch Up,Instrumental,0.016,0.056
+Benchmark_CentreChannel,musdb7,Buitraker - Revo X,Vocals,-7.153,-7.041
+Benchmark_CentreChannel,musdb7,Buitraker - Revo X,Instrumental,1.211,1.218
+Benchmark_CentreChannel,musdb7,Carlos Gonzalez - A Place For Us,Vocals,0.721,0.934
+Benchmark_CentreChannel,musdb7,Carlos Gonzalez - A Place For Us,Instrumental,0.703,0.703
+Benchmark_CentreChannel,musdb7,Cristina Vane - So Easy,Vocals,-4.397,-3.960
+Benchmark_CentreChannel,musdb7,Cristina Vane - So Easy,Instrumental,0.592,0.594
+Benchmark_CentreChannel,musdb7,Detsky Sad - Walkie Talkie,Vocals,-1.090,-1.411
+Benchmark_CentreChannel,musdb7,Detsky Sad - Walkie Talkie,Instrumental,0.797,1.006
+Benchmark_CentreChannel,musdb7,Enda Reilly - Cur An Long Ag Seol,Vocals,-0.905,-0.813
+Benchmark_CentreChannel,musdb7,Enda Reilly - Cur An Long Ag Seol,Instrumental,0.359,0.300
+Benchmark_CentreChannel,musdb7,Forkupines - Semantics,Vocals,-3.500,-4.029
+Benchmark_CentreChannel,musdb7,Forkupines - Semantics,Instrumental,-0.256,-0.191
+Benchmark_CentreChannel,musdb7,Georgia Wonder - Siren,Vocals,-2.734,-2.504
+Benchmark_CentreChannel,musdb7,Georgia Wonder - Siren,Instrumental,0.648,0.698
+Benchmark_CentreChannel,musdb7,Girls Under Glass - We Feel Alright,Vocals,-3.908,-4.145
+Benchmark_CentreChannel,musdb7,Girls Under Glass - We Feel Alright,Instrumental,0.626,0.614
+Benchmark_CentreChannel,musdb7,Hollow Ground - Ill Fate,Vocals,-6.329,-5.755
+Benchmark_CentreChannel,musdb7,Hollow Ground - Ill Fate,Instrumental,0.318,0.314
+Benchmark_CentreChannel,musdb7,James Elder & Mark M Thompson - The English Actor,Vocals,-2.239,-3.358
+Benchmark_CentreChannel,musdb7,James Elder & Mark M Thompson - The English Actor,Instrumental,0.149,0.295
+Benchmark_CentreChannel,musdb7,Juliet's Rescue - Heartbeats,Vocals,-6.704,-6.554
+Benchmark_CentreChannel,musdb7,Juliet's Rescue - Heartbeats,Instrumental,-0.089,-0.114
+Benchmark_CentreChannel,musdb7,Little Chicago's Finest - My Own,Vocals,-4.397,-4.466
+Benchmark_CentreChannel,musdb7,Little Chicago's Finest - My Own,Instrumental,0.528,0.523
+Benchmark_CentreChannel,musdb7,Louis Cressy Band - Good Time,Vocals,-4.286,-3.939
+Benchmark_CentreChannel,musdb7,Louis Cressy Band - Good Time,Instrumental,1.717,1.833
+Benchmark_CentreChannel,musdb7,Lyndsey Ollard - Catching Up,Vocals,-0.588,-2.377
+Benchmark_CentreChannel,musdb7,Lyndsey Ollard - Catching Up,Instrumental,0.360,0.401
+Benchmark_CentreChannel,musdb7,M.E.R.C. Music - Knockout,Vocals,-2.657,-3.121
+Benchmark_CentreChannel,musdb7,M.E.R.C. Music - Knockout,Instrumental,0.030,-0.017
+Benchmark_CentreChannel,musdb7,Moosmusic - Big Dummy Shake,Vocals,-2.711,-1.860
+Benchmark_CentreChannel,musdb7,Moosmusic - Big Dummy Shake,Instrumental,0.325,0.329
+Benchmark_CentreChannel,musdb7,Motor Tapes - Shore,Vocals,-10.454,-10.383
+Benchmark_CentreChannel,musdb7,Motor Tapes - Shore,Instrumental,0.846,0.865
+Benchmark_CentreChannel,musdb7,Mu - Too Bright,Vocals,-3.078,-2.108
+Benchmark_CentreChannel,musdb7,Mu - Too Bright,Instrumental,0.376,0.390
+Benchmark_CentreChannel,musdb7,Nerve 9 - Pray For The Rain,Vocals,-0.068,-0.744
+Benchmark_CentreChannel,musdb7,Nerve 9 - Pray For The Rain,Instrumental,0.161,0.217
+Benchmark_CentreChannel,musdb7,PR - Happy Daze,Vocals,-21.966,-39.957
+Benchmark_CentreChannel,musdb7,PR - Happy Daze,Instrumental,0.060,0.060
+Benchmark_CentreChannel,musdb7,PR - Oh No,Vocals,-21.659,-29.314
+Benchmark_CentreChannel,musdb7,PR - Oh No,Instrumental,0.520,0.517
+Benchmark_CentreChannel,musdb7,Punkdisco - Oral Hygiene,Vocals,-6.462,-5.560
+Benchmark_CentreChannel,musdb7,Punkdisco - Oral Hygiene,Instrumental,0.182,0.172
+Benchmark_CentreChannel,musdb7,Raft Monk - Tiring,Vocals,-5.057,-5.154
+Benchmark_CentreChannel,musdb7,Raft Monk - Tiring,Instrumental,0.274,0.379
+Benchmark_CentreChannel,musdb7,Sambasevam Shanmugam - Kaathaadi,Vocals,-1.696,-4.941
+Benchmark_CentreChannel,musdb7,Sambasevam Shanmugam - Kaathaadi,Instrumental,0.158,0.317
+Benchmark_CentreChannel,musdb7,Secretariat - Borderline,Vocals,-2.450,-1.257
+Benchmark_CentreChannel,musdb7,Secretariat - Borderline,Instrumental,0.073,0.036
+Benchmark_CentreChannel,musdb7,Secretariat - Over The Top,Vocals,-6.312,-5.613
+Benchmark_CentreChannel,musdb7,Secretariat - Over The Top,Instrumental,0.326,0.275
+Benchmark_CentreChannel,musdb7,Side Effects Project - Sing With Me,Vocals,-2.164,-2.638
+Benchmark_CentreChannel,musdb7,Side Effects Project - Sing With Me,Instrumental,0.249,0.224
+Benchmark_CentreChannel,musdb7,Signe Jakobsen - What Have You Done To Me,Vocals,-2.597,-2.064
+Benchmark_CentreChannel,musdb7,Signe Jakobsen - What Have You Done To Me,Instrumental,0.753,0.762
+Benchmark_CentreChannel,musdb7,Skelpolu - Resurrection,Vocals,-5.264,-5.538
+Benchmark_CentreChannel,musdb7,Skelpolu - Resurrection,Instrumental,0.015,0.034
+Benchmark_CentreChannel,musdb7,Speak Softly - Broken Man,Vocals,-9.538,-9.399
+Benchmark_CentreChannel,musdb7,Speak Softly - Broken Man,Instrumental,0.119,0.070
+Benchmark_CentreChannel,musdb7,Speak Softly - Like Horses,Vocals,-5.001,-5.769
+Benchmark_CentreChannel,musdb7,Speak Softly - Like Horses,Instrumental,0.008,-0.001
+Benchmark_CentreChannel,musdb7,The Doppler Shift - Atrophy,Vocals,-4.875,-4.828
+Benchmark_CentreChannel,musdb7,The Doppler Shift - Atrophy,Instrumental,-0.233,-0.226
+Benchmark_CentreChannel,musdb7,The Easton Ellises (Baumi) - SDRNR,Vocals,-2.814,-3.164
+Benchmark_CentreChannel,musdb7,The Easton Ellises (Baumi) - SDRNR,Instrumental,0.216,0.205
+Benchmark_CentreChannel,musdb7,The Easton Ellises - Falcon 69,Vocals,-4.420,-4.548
+Benchmark_CentreChannel,musdb7,The Easton Ellises - Falcon 69,Instrumental,0.031,0.051
+Benchmark_CentreChannel,musdb7,The Long Wait - Dark Horses,Vocals,-3.807,-3.491
+Benchmark_CentreChannel,musdb7,The Long Wait - Dark Horses,Instrumental,-0.054,-0.082
+Benchmark_CentreChannel,musdb7,The Mountaineering Club - Mallory,Vocals,-6.854,-6.754
+Benchmark_CentreChannel,musdb7,The Mountaineering Club - Mallory,Instrumental,0.213,0.248
+Benchmark_CentreChannel,musdb7,The Sunshine Garcia Band - For I Am The Moon,Vocals,-3.893,-3.144
+Benchmark_CentreChannel,musdb7,The Sunshine Garcia Band - For I Am The Moon,Instrumental,0.066,0.058
+Benchmark_CentreChannel,musdb7,Timboz - Pony,Vocals,-7.833,-8.044
+Benchmark_CentreChannel,musdb7,Timboz - Pony,Instrumental,1.019,1.053
+Benchmark_CentreChannel,musdb7,Tom McKenzie - Directions,Vocals,-7.646,-8.121
+Benchmark_CentreChannel,musdb7,Tom McKenzie - Directions,Instrumental,1.254,1.268
+Benchmark_CentreChannel,musdb7,Triviul feat. The Fiend - Widow,Vocals,0.009,-0.455
+Benchmark_CentreChannel,musdb7,Triviul feat. The Fiend - Widow,Instrumental,-0.421,-0.475
+Benchmark_CentreChannel,musdb7,We Fell From The Sky - Not You,Vocals,-6.798,-6.458
+Benchmark_CentreChannel,musdb7,We Fell From The Sky - Not You,Instrumental,0.696,0.686
+Benchmark_CentreChannel,musdb7,Zeno - Signs,Vocals,-1.979,-1.591
+Benchmark_CentreChannel,musdb7,Zeno - Signs,Instrumental,0.269,0.274
+Benchmark_CentreChannel,musdb7_phone,Al James - Schoolboy Facination,Vocals,2.130,2.573
+Benchmark_CentreChannel,musdb7_phone,Al James - Schoolboy Facination,Instrumental,0.156,0.304
+Benchmark_CentreChannel,musdb7_phone,AM Contra - Heart Peripheral,Vocals,6.043,6.098
+Benchmark_CentreChannel,musdb7_phone,AM Contra - Heart Peripheral,Instrumental,-1.866,-2.146
+Benchmark_CentreChannel,musdb7_phone,Angels In Amplifiers - I'm Alright,Vocals,0.768,1.352
+Benchmark_CentreChannel,musdb7_phone,Angels In Amplifiers - I'm Alright,Instrumental,0.307,0.241
+Benchmark_CentreChannel,musdb7_phone,Arise - Run Run Run,Vocals,-1.529,-0.969
+Benchmark_CentreChannel,musdb7_phone,Arise - Run Run Run,Instrumental,0.484,0.469
+Benchmark_CentreChannel,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Vocals,-0.476,-2.719
+Benchmark_CentreChannel,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,0.346,0.762
+Benchmark_CentreChannel,musdb7_phone,BKS - Bulldozer,Vocals,-2.500,-2.598
+Benchmark_CentreChannel,musdb7_phone,BKS - Bulldozer,Instrumental,-0.695,-0.469
+Benchmark_CentreChannel,musdb7_phone,BKS - Too Much,Vocals,4.150,3.900
+Benchmark_CentreChannel,musdb7_phone,BKS - Too Much,Instrumental,0.308,0.520
+Benchmark_CentreChannel,musdb7_phone,Bobby Nobody - Stitch Up,Vocals,-1.920,-2.681
+Benchmark_CentreChannel,musdb7_phone,Bobby Nobody - Stitch Up,Instrumental,-0.007,0.115
+Benchmark_CentreChannel,musdb7_phone,Buitraker - Revo X,Vocals,-1.758,-1.641
+Benchmark_CentreChannel,musdb7_phone,Buitraker - Revo X,Instrumental,3.014,3.025
+Benchmark_CentreChannel,musdb7_phone,Carlos Gonzalez - A Place For Us,Vocals,1.860,1.560
+Benchmark_CentreChannel,musdb7_phone,Carlos Gonzalez - A Place For Us,Instrumental,-0.267,-0.222
+Benchmark_CentreChannel,musdb7_phone,Cristina Vane - So Easy,Vocals,4.723,4.407
+Benchmark_CentreChannel,musdb7_phone,Cristina Vane - So Easy,Instrumental,-1.545,-1.698
+Benchmark_CentreChannel,musdb7_phone,Detsky Sad - Walkie Talkie,Vocals,2.376,2.662
+Benchmark_CentreChannel,musdb7_phone,Detsky Sad - Walkie Talkie,Instrumental,0.196,0.764
+Benchmark_CentreChannel,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Vocals,3.909,3.742
+Benchmark_CentreChannel,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Instrumental,0.481,0.388
+Benchmark_CentreChannel,musdb7_phone,Forkupines - Semantics,Vocals,-1.297,-1.594
+Benchmark_CentreChannel,musdb7_phone,Forkupines - Semantics,Instrumental,-0.225,-0.039
+Benchmark_CentreChannel,musdb7_phone,Georgia Wonder - Siren,Vocals,0.205,0.580
+Benchmark_CentreChannel,musdb7_phone,Georgia Wonder - Siren,Instrumental,0.686,0.768
+Benchmark_CentreChannel,musdb7_phone,Girls Under Glass - We Feel Alright,Vocals,-1.098,-1.177
+Benchmark_CentreChannel,musdb7_phone,Girls Under Glass - We Feel Alright,Instrumental,0.899,0.873
+Benchmark_CentreChannel,musdb7_phone,Hollow Ground - Ill Fate,Vocals,1.176,1.195
+Benchmark_CentreChannel,musdb7_phone,Hollow Ground - Ill Fate,Instrumental,0.028,0.122
+Benchmark_CentreChannel,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Vocals,-0.495,-1.010
+Benchmark_CentreChannel,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Instrumental,0.061,0.190
+Benchmark_CentreChannel,musdb7_phone,Juliet's Rescue - Heartbeats,Vocals,0.296,0.305
+Benchmark_CentreChannel,musdb7_phone,Juliet's Rescue - Heartbeats,Instrumental,-0.787,-0.814
+Benchmark_CentreChannel,musdb7_phone,Little Chicago's Finest - My Own,Vocals,-0.746,-1.699
+Benchmark_CentreChannel,musdb7_phone,Little Chicago's Finest - My Own,Instrumental,0.601,0.994
+Benchmark_CentreChannel,musdb7_phone,Louis Cressy Band - Good Time,Vocals,-1.715,-1.111
+Benchmark_CentreChannel,musdb7_phone,Louis Cressy Band - Good Time,Instrumental,2.347,2.456
+Benchmark_CentreChannel,musdb7_phone,Lyndsey Ollard - Catching Up,Vocals,3.543,2.936
+Benchmark_CentreChannel,musdb7_phone,Lyndsey Ollard - Catching Up,Instrumental,-2.121,-1.868
+Benchmark_CentreChannel,musdb7_phone,M.E.R.C. Music - Knockout,Vocals,-0.503,-0.700
+Benchmark_CentreChannel,musdb7_phone,M.E.R.C. Music - Knockout,Instrumental,-0.037,-0.179
+Benchmark_CentreChannel,musdb7_phone,Moosmusic - Big Dummy Shake,Vocals,1.808,2.781
+Benchmark_CentreChannel,musdb7_phone,Moosmusic - Big Dummy Shake,Instrumental,-0.446,-1.058
+Benchmark_CentreChannel,musdb7_phone,Motor Tapes - Shore,Vocals,-7.753,-7.765
+Benchmark_CentreChannel,musdb7_phone,Motor Tapes - Shore,Instrumental,1.783,1.936
+Benchmark_CentreChannel,musdb7_phone,Mu - Too Bright,Vocals,4.800,5.171
+Benchmark_CentreChannel,musdb7_phone,Mu - Too Bright,Instrumental,-0.157,-0.178
+Benchmark_CentreChannel,musdb7_phone,Nerve 9 - Pray For The Rain,Vocals,2.243,2.551
+Benchmark_CentreChannel,musdb7_phone,Nerve 9 - Pray For The Rain,Instrumental,-1.379,-1.197
+Benchmark_CentreChannel,musdb7_phone,PR - Happy Daze,Vocals,-13.405,-30.843
+Benchmark_CentreChannel,musdb7_phone,PR - Happy Daze,Instrumental,0.497,0.507
+Benchmark_CentreChannel,musdb7_phone,PR - Oh No,Vocals,-12.977,-20.505
+Benchmark_CentreChannel,musdb7_phone,PR - Oh No,Instrumental,1.373,1.417
+Benchmark_CentreChannel,musdb7_phone,Punkdisco - Oral Hygiene,Vocals,1.148,1.802
+Benchmark_CentreChannel,musdb7_phone,Punkdisco - Oral Hygiene,Instrumental,-0.902,-1.444
+Benchmark_CentreChannel,musdb7_phone,Raft Monk - Tiring,Vocals,0.659,0.448
+Benchmark_CentreChannel,musdb7_phone,Raft Monk - Tiring,Instrumental,-0.526,-0.306
+Benchmark_CentreChannel,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Vocals,3.398,0.319
+Benchmark_CentreChannel,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Instrumental,-1.016,0.408
+Benchmark_CentreChannel,musdb7_phone,Secretariat - Borderline,Vocals,-0.873,0.247
+Benchmark_CentreChannel,musdb7_phone,Secretariat - Borderline,Instrumental,-0.199,-0.330
+Benchmark_CentreChannel,musdb7_phone,Secretariat - Over The Top,Vocals,0.244,1.639
+Benchmark_CentreChannel,musdb7_phone,Secretariat - Over The Top,Instrumental,0.649,0.383
+Benchmark_CentreChannel,musdb7_phone,Side Effects Project - Sing With Me,Vocals,4.656,4.442
+Benchmark_CentreChannel,musdb7_phone,Side Effects Project - Sing With Me,Instrumental,-0.072,-0.197
+Benchmark_CentreChannel,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Vocals,1.207,0.946
+Benchmark_CentreChannel,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Instrumental,0.530,0.850
+Benchmark_CentreChannel,musdb7_phone,Skelpolu - Resurrection,Vocals,1.742,1.378
+Benchmark_CentreChannel,musdb7_phone,Skelpolu - Resurrection,Instrumental,-0.576,-0.692
+Benchmark_CentreChannel,musdb7_phone,Speak Softly - Broken Man,Vocals,-2.862,-2.449
+Benchmark_CentreChannel,musdb7_phone,Speak Softly - Broken Man,Instrumental,0.776,0.486
+Benchmark_CentreChannel,musdb7_phone,Speak Softly - Like Horses,Vocals,-0.674,-1.220
+Benchmark_CentreChannel,musdb7_phone,Speak Softly - Like Horses,Instrumental,-0.131,-0.148
+Benchmark_CentreChannel,musdb7_phone,The Doppler Shift - Atrophy,Vocals,-0.835,-0.924
+Benchmark_CentreChannel,musdb7_phone,The Doppler Shift - Atrophy,Instrumental,-1.078,-1.147
+Benchmark_CentreChannel,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Vocals,1.508,1.219
+Benchmark_CentreChannel,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Instrumental,-0.210,-0.369
+Benchmark_CentreChannel,musdb7_phone,The Easton Ellises - Falcon 69,Vocals,-2.240,-2.146
+Benchmark_CentreChannel,musdb7_phone,The Easton Ellises - Falcon 69,Instrumental,0.217,0.259
+Benchmark_CentreChannel,musdb7_phone,The Long Wait - Dark Horses,Vocals,2.609,3.441
+Benchmark_CentreChannel,musdb7_phone,The Long Wait - Dark Horses,Instrumental,-0.810,-1.146
+Benchmark_CentreChannel,musdb7_phone,The Mountaineering Club - Mallory,Vocals,0.826,1.044
+Benchmark_CentreChannel,musdb7_phone,The Mountaineering Club - Mallory,Instrumental,0.091,0.164
+Benchmark_CentreChannel,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Vocals,1.812,1.520
+Benchmark_CentreChannel,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Instrumental,-0.304,-0.391
+Benchmark_CentreChannel,musdb7_phone,Timboz - Pony,Vocals,0.828,0.561
+Benchmark_CentreChannel,musdb7_phone,Timboz - Pony,Instrumental,0.741,0.864
+Benchmark_CentreChannel,musdb7_phone,Tom McKenzie - Directions,Vocals,-3.660,-3.905
+Benchmark_CentreChannel,musdb7_phone,Tom McKenzie - Directions,Instrumental,0.738,0.866
+Benchmark_CentreChannel,musdb7_phone,Triviul feat. The Fiend - Widow,Vocals,3.017,2.997
+Benchmark_CentreChannel,musdb7_phone,Triviul feat. The Fiend - Widow,Instrumental,-2.240,-2.167
+Benchmark_CentreChannel,musdb7_phone,We Fell From The Sky - Not You,Vocals,-3.086,-2.740
+Benchmark_CentreChannel,musdb7_phone,We Fell From The Sky - Not You,Instrumental,1.024,1.028
+Benchmark_CentreChannel,musdb7_phone,Zeno - Signs,Vocals,0.541,0.942
+Benchmark_CentreChannel,musdb7_phone,Zeno - Signs,Instrumental,0.324,0.355
+UVR-MDX-NET-Inst_HQ_3,musdb7,Al James - Schoolboy Facination,Vocals,10.450,10.387
+UVR-MDX-NET-Inst_HQ_3,musdb7,Al James - Schoolboy Facination,Instrumental,11.566,11.516
+UVR-MDX-NET-Inst_HQ_3,musdb7,AM Contra - Heart Peripheral,Vocals,12.235,12.965
+UVR-MDX-NET-Inst_HQ_3,musdb7,AM Contra - Heart Peripheral,Instrumental,15.958,16.314
+UVR-MDX-NET-Inst_HQ_3,musdb7,Angels In Amplifiers - I'm Alright,Vocals,12.951,12.108
+UVR-MDX-NET-Inst_HQ_3,musdb7,Angels In Amplifiers - I'm Alright,Instrumental,15.089,14.217
+UVR-MDX-NET-Inst_HQ_3,musdb7,Arise - Run Run Run,Vocals,10.246,10.412
+UVR-MDX-NET-Inst_HQ_3,musdb7,Arise - Run Run Run,Instrumental,18.661,19.850
+UVR-MDX-NET-Inst_HQ_3,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Vocals,6.599,8.059
+UVR-MDX-NET-Inst_HQ_3,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,13.383,16.477
+UVR-MDX-NET-Inst_HQ_3,musdb7,BKS - Bulldozer,Vocals,7.699,7.448
+UVR-MDX-NET-Inst_HQ_3,musdb7,BKS - Bulldozer,Instrumental,13.732,14.337
+UVR-MDX-NET-Inst_HQ_3,musdb7,BKS - Too Much,Vocals,12.950,12.336
+UVR-MDX-NET-Inst_HQ_3,musdb7,BKS - Too Much,Instrumental,16.334,16.773
+UVR-MDX-NET-Inst_HQ_3,musdb7,Bobby Nobody - Stitch Up,Vocals,10.920,11.827
+UVR-MDX-NET-Inst_HQ_3,musdb7,Bobby Nobody - Stitch Up,Instrumental,16.493,16.880
+UVR-MDX-NET-Inst_HQ_3,musdb7,Buitraker - Revo X,Vocals,7.277,7.486
+UVR-MDX-NET-Inst_HQ_3,musdb7,Buitraker - Revo X,Instrumental,15.641,15.378
+UVR-MDX-NET-Inst_HQ_3,musdb7,Carlos Gonzalez - A Place For Us,Vocals,8.630,9.762
+UVR-MDX-NET-Inst_HQ_3,musdb7,Carlos Gonzalez - A Place For Us,Instrumental,8.612,8.936
+UVR-MDX-NET-Inst_HQ_3,musdb7,Cristina Vane - So Easy,Vocals,14.019,14.411
+UVR-MDX-NET-Inst_HQ_3,musdb7,Cristina Vane - So Easy,Instrumental,19.009,19.181
+UVR-MDX-NET-Inst_HQ_3,musdb7,Detsky Sad - Walkie Talkie,Vocals,8.436,8.950
+UVR-MDX-NET-Inst_HQ_3,musdb7,Detsky Sad - Walkie Talkie,Instrumental,10.323,11.007
+UVR-MDX-NET-Inst_HQ_3,musdb7,Enda Reilly - Cur An Long Ag Seol,Vocals,14.732,14.538
+UVR-MDX-NET-Inst_HQ_3,musdb7,Enda Reilly - Cur An Long Ag Seol,Instrumental,15.995,16.740
+UVR-MDX-NET-Inst_HQ_3,musdb7,Forkupines - Semantics,Vocals,10.410,9.819
+UVR-MDX-NET-Inst_HQ_3,musdb7,Forkupines - Semantics,Instrumental,13.654,14.171
+UVR-MDX-NET-Inst_HQ_3,musdb7,Georgia Wonder - Siren,Vocals,8.205,9.763
+UVR-MDX-NET-Inst_HQ_3,musdb7,Georgia Wonder - Siren,Instrumental,11.587,12.242
+UVR-MDX-NET-Inst_HQ_3,musdb7,Girls Under Glass - We Feel Alright,Vocals,6.861,6.832
+UVR-MDX-NET-Inst_HQ_3,musdb7,Girls Under Glass - We Feel Alright,Instrumental,11.395,11.179
+UVR-MDX-NET-Inst_HQ_3,musdb7,Hollow Ground - Ill Fate,Vocals,7.808,7.975
+UVR-MDX-NET-Inst_HQ_3,musdb7,Hollow Ground - Ill Fate,Instrumental,14.455,14.486
+UVR-MDX-NET-Inst_HQ_3,musdb7,James Elder & Mark M Thompson - The English Actor,Vocals,8.033,8.680
+UVR-MDX-NET-Inst_HQ_3,musdb7,James Elder & Mark M Thompson - The English Actor,Instrumental,10.421,11.219
+UVR-MDX-NET-Inst_HQ_3,musdb7,Juliet's Rescue - Heartbeats,Vocals,12.618,12.463
+UVR-MDX-NET-Inst_HQ_3,musdb7,Juliet's Rescue - Heartbeats,Instrumental,19.233,19.601
+UVR-MDX-NET-Inst_HQ_3,musdb7,Little Chicago's Finest - My Own,Vocals,9.616,10.393
+UVR-MDX-NET-Inst_HQ_3,musdb7,Little Chicago's Finest - My Own,Instrumental,14.541,16.427
+UVR-MDX-NET-Inst_HQ_3,musdb7,Louis Cressy Band - Good Time,Vocals,11.117,11.849
+UVR-MDX-NET-Inst_HQ_3,musdb7,Louis Cressy Band - Good Time,Instrumental,17.120,17.874
+UVR-MDX-NET-Inst_HQ_3,musdb7,Lyndsey Ollard - Catching Up,Vocals,15.904,14.226
+UVR-MDX-NET-Inst_HQ_3,musdb7,Lyndsey Ollard - Catching Up,Instrumental,16.852,17.446
+UVR-MDX-NET-Inst_HQ_3,musdb7,M.E.R.C. Music - Knockout,Vocals,10.127,10.229
+UVR-MDX-NET-Inst_HQ_3,musdb7,M.E.R.C. Music - Knockout,Instrumental,12.814,12.801
+UVR-MDX-NET-Inst_HQ_3,musdb7,Moosmusic - Big Dummy Shake,Vocals,12.990,13.284
+UVR-MDX-NET-Inst_HQ_3,musdb7,Moosmusic - Big Dummy Shake,Instrumental,16.026,15.928
+UVR-MDX-NET-Inst_HQ_3,musdb7,Motor Tapes - Shore,Vocals,0.407,0.379
+UVR-MDX-NET-Inst_HQ_3,musdb7,Motor Tapes - Shore,Instrumental,11.707,11.896
+UVR-MDX-NET-Inst_HQ_3,musdb7,Mu - Too Bright,Vocals,16.171,16.124
+UVR-MDX-NET-Inst_HQ_3,musdb7,Mu - Too Bright,Instrumental,19.625,18.700
+UVR-MDX-NET-Inst_HQ_3,musdb7,Nerve 9 - Pray For The Rain,Vocals,10.835,10.740
+UVR-MDX-NET-Inst_HQ_3,musdb7,Nerve 9 - Pray For The Rain,Instrumental,11.064,11.611
+UVR-MDX-NET-Inst_HQ_3,musdb7,PR - Happy Daze,Vocals,-2.393,-14.215
+UVR-MDX-NET-Inst_HQ_3,musdb7,PR - Happy Daze,Instrumental,19.633,19.642
+UVR-MDX-NET-Inst_HQ_3,musdb7,PR - Oh No,Vocals,2.802,-0.853
+UVR-MDX-NET-Inst_HQ_3,musdb7,PR - Oh No,Instrumental,24.981,28.993
+UVR-MDX-NET-Inst_HQ_3,musdb7,Punkdisco - Oral Hygiene,Vocals,7.166,7.625
+UVR-MDX-NET-Inst_HQ_3,musdb7,Punkdisco - Oral Hygiene,Instrumental,13.811,13.804
+UVR-MDX-NET-Inst_HQ_3,musdb7,Raft Monk - Tiring,Vocals,7.994,8.020
+UVR-MDX-NET-Inst_HQ_3,musdb7,Raft Monk - Tiring,Instrumental,13.325,14.125
+UVR-MDX-NET-Inst_HQ_3,musdb7,Sambasevam Shanmugam - Kaathaadi,Vocals,18.103,15.049
+UVR-MDX-NET-Inst_HQ_3,musdb7,Sambasevam Shanmugam - Kaathaadi,Instrumental,19.957,19.964
+UVR-MDX-NET-Inst_HQ_3,musdb7,Secretariat - Borderline,Vocals,10.177,11.449
+UVR-MDX-NET-Inst_HQ_3,musdb7,Secretariat - Borderline,Instrumental,12.700,12.190
+UVR-MDX-NET-Inst_HQ_3,musdb7,Secretariat - Over The Top,Vocals,11.944,12.167
+UVR-MDX-NET-Inst_HQ_3,musdb7,Secretariat - Over The Top,Instrumental,18.582,18.412
+UVR-MDX-NET-Inst_HQ_3,musdb7,Side Effects Project - Sing With Me,Vocals,13.634,14.602
+UVR-MDX-NET-Inst_HQ_3,musdb7,Side Effects Project - Sing With Me,Instrumental,16.046,16.529
+UVR-MDX-NET-Inst_HQ_3,musdb7,Signe Jakobsen - What Have You Done To Me,Vocals,13.332,12.282
+UVR-MDX-NET-Inst_HQ_3,musdb7,Signe Jakobsen - What Have You Done To Me,Instrumental,16.682,16.505
+UVR-MDX-NET-Inst_HQ_3,musdb7,Skelpolu - Resurrection,Vocals,3.004,3.716
+UVR-MDX-NET-Inst_HQ_3,musdb7,Skelpolu - Resurrection,Instrumental,8.282,9.307
+UVR-MDX-NET-Inst_HQ_3,musdb7,Speak Softly - Broken Man,Vocals,10.728,10.563
+UVR-MDX-NET-Inst_HQ_3,musdb7,Speak Softly - Broken Man,Instrumental,20.385,20.484
+UVR-MDX-NET-Inst_HQ_3,musdb7,Speak Softly - Like Horses,Vocals,9.069,8.775
+UVR-MDX-NET-Inst_HQ_3,musdb7,Speak Softly - Like Horses,Instrumental,14.078,13.546
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Doppler Shift - Atrophy,Vocals,9.619,9.660
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Doppler Shift - Atrophy,Instrumental,14.261,14.268
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Easton Ellises (Baumi) - SDRNR,Vocals,7.374,7.287
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Easton Ellises (Baumi) - SDRNR,Instrumental,10.404,10.211
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Easton Ellises - Falcon 69,Vocals,3.863,5.250
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Easton Ellises - Falcon 69,Instrumental,8.315,10.539
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Long Wait - Dark Horses,Vocals,10.857,10.951
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Long Wait - Dark Horses,Instrumental,14.610,15.094
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Mountaineering Club - Mallory,Vocals,9.981,10.561
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Mountaineering Club - Mallory,Instrumental,17.049,18.277
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Sunshine Garcia Band - For I Am The Moon,Vocals,13.005,14.864
+UVR-MDX-NET-Inst_HQ_3,musdb7,The Sunshine Garcia Band - For I Am The Moon,Instrumental,16.964,19.541
+UVR-MDX-NET-Inst_HQ_3,musdb7,Timboz - Pony,Vocals,6.471,5.964
+UVR-MDX-NET-Inst_HQ_3,musdb7,Timboz - Pony,Instrumental,15.324,15.324
+UVR-MDX-NET-Inst_HQ_3,musdb7,Tom McKenzie - Directions,Vocals,5.780,5.326
+UVR-MDX-NET-Inst_HQ_3,musdb7,Tom McKenzie - Directions,Instrumental,14.680,14.777
+UVR-MDX-NET-Inst_HQ_3,musdb7,Triviul feat. The Fiend - Widow,Vocals,11.492,11.654
+UVR-MDX-NET-Inst_HQ_3,musdb7,Triviul feat. The Fiend - Widow,Instrumental,11.062,11.064
+UVR-MDX-NET-Inst_HQ_3,musdb7,We Fell From The Sky - Not You,Vocals,7.599,7.759
+UVR-MDX-NET-Inst_HQ_3,musdb7,We Fell From The Sky - Not You,Instrumental,15.093,15.030
+UVR-MDX-NET-Inst_HQ_3,musdb7,Zeno - Signs,Vocals,10.807,11.586
+UVR-MDX-NET-Inst_HQ_3,musdb7,Zeno - Signs,Instrumental,13.055,13.772
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Al James - Schoolboy Facination,Vocals,9.378,9.561
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Al James - Schoolboy Facination,Instrumental,7.403,6.963
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,AM Contra - Heart Peripheral,Vocals,13.403,14.573
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,AM Contra - Heart Peripheral,Instrumental,5.493,6.714
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Angels In Amplifiers - I'm Alright,Vocals,12.388,12.082
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Angels In Amplifiers - I'm Alright,Instrumental,11.926,11.166
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Arise - Run Run Run,Vocals,10.425,10.500
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Arise - Run Run Run,Instrumental,12.439,13.391
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Vocals,6.068,6.722
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,6.890,10.662
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,BKS - Bulldozer,Vocals,6.727,6.014
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,BKS - Bulldozer,Instrumental,8.532,8.888
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,BKS - Too Much,Vocals,11.014,12.250
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,BKS - Too Much,Instrumental,7.172,9.871
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Bobby Nobody - Stitch Up,Vocals,9.899,11.017
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Bobby Nobody - Stitch Up,Instrumental,11.812,12.591
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Buitraker - Revo X,Vocals,5.588,6.073
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Buitraker - Revo X,Instrumental,10.360,10.117
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Carlos Gonzalez - A Place For Us,Vocals,8.069,8.860
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Carlos Gonzalez - A Place For Us,Instrumental,5.943,6.108
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Cristina Vane - So Easy,Vocals,17.418,17.466
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Cristina Vane - So Easy,Instrumental,11.151,11.361
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Detsky Sad - Walkie Talkie,Vocals,9.796,12.199
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Detsky Sad - Walkie Talkie,Instrumental,7.617,9.943
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Vocals,14.074,14.035
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Instrumental,10.647,11.305
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Forkupines - Semantics,Vocals,6.671,8.611
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Forkupines - Semantics,Instrumental,7.743,10.217
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Georgia Wonder - Siren,Vocals,7.987,7.738
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Georgia Wonder - Siren,Instrumental,8.468,8.734
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Girls Under Glass - We Feel Alright,Vocals,6.053,6.274
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Girls Under Glass - We Feel Alright,Instrumental,8.051,7.936
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Hollow Ground - Ill Fate,Vocals,6.768,7.005
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Hollow Ground - Ill Fate,Instrumental,5.621,5.891
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Vocals,4.947,5.275
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Instrumental,5.504,5.839
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Juliet's Rescue - Heartbeats,Vocals,9.423,9.901
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Juliet's Rescue - Heartbeats,Instrumental,8.341,8.328
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Little Chicago's Finest - My Own,Vocals,8.251,8.463
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Little Chicago's Finest - My Own,Instrumental,9.597,11.192
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Louis Cressy Band - Good Time,Vocals,9.924,10.338
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Louis Cressy Band - Good Time,Instrumental,13.985,14.506
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Lyndsey Ollard - Catching Up,Vocals,12.004,12.487
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Lyndsey Ollard - Catching Up,Instrumental,6.340,8.709
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,M.E.R.C. Music - Knockout,Vocals,8.421,9.216
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,M.E.R.C. Music - Knockout,Instrumental,8.887,9.146
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Moosmusic - Big Dummy Shake,Vocals,11.057,11.862
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Moosmusic - Big Dummy Shake,Instrumental,8.803,8.262
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Motor Tapes - Shore,Vocals,0.045,0.049
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Motor Tapes - Shore,Instrumental,9.581,9.733
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Mu - Too Bright,Vocals,16.423,16.640
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Mu - Too Bright,Instrumental,11.467,11.304
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Nerve 9 - Pray For The Rain,Vocals,7.270,9.778
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Nerve 9 - Pray For The Rain,Instrumental,3.649,5.857
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,PR - Happy Daze,Vocals,-0.014,-6.079
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,PR - Happy Daze,Instrumental,13.888,25.280
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,PR - Oh No,Vocals,0.180,-0.082
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,PR - Oh No,Instrumental,14.530,21.810
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Punkdisco - Oral Hygiene,Vocals,10.202,9.459
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Punkdisco - Oral Hygiene,Instrumental,8.152,7.560
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Raft Monk - Tiring,Vocals,5.681,6.895
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Raft Monk - Tiring,Instrumental,4.496,5.554
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Vocals,14.348,11.484
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Instrumental,9.934,11.129
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Secretariat - Borderline,Vocals,9.505,10.651
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Secretariat - Borderline,Instrumental,10.179,10.359
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Secretariat - Over The Top,Vocals,10.417,11.159
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Secretariat - Over The Top,Instrumental,10.822,9.760
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Side Effects Project - Sing With Me,Vocals,12.473,14.634
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Side Effects Project - Sing With Me,Instrumental,7.744,8.520
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Vocals,10.252,11.921
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Instrumental,9.575,11.072
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Skelpolu - Resurrection,Vocals,3.950,3.213
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Skelpolu - Resurrection,Instrumental,1.632,1.487
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Speak Softly - Broken Man,Vocals,9.858,9.363
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Speak Softly - Broken Man,Instrumental,13.495,14.231
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Speak Softly - Like Horses,Vocals,2.968,4.110
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Speak Softly - Like Horses,Instrumental,3.511,5.102
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Doppler Shift - Atrophy,Vocals,6.315,9.386
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Doppler Shift - Atrophy,Instrumental,6.072,8.972
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Vocals,4.717,6.313
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Instrumental,3.000,4.984
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Easton Ellises - Falcon 69,Vocals,0.124,0.125
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Easton Ellises - Falcon 69,Instrumental,2.581,2.443
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Long Wait - Dark Horses,Vocals,10.137,10.714
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Long Wait - Dark Horses,Instrumental,6.718,6.335
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Mountaineering Club - Mallory,Vocals,8.733,9.350
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Mountaineering Club - Mallory,Instrumental,7.998,8.876
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Vocals,10.156,12.107
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Instrumental,8.041,11.126
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Timboz - Pony,Vocals,3.707,5.085
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Timboz - Pony,Instrumental,3.620,4.946
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Tom McKenzie - Directions,Vocals,7.942,9.339
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Tom McKenzie - Directions,Instrumental,12.340,14.594
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Triviul feat. The Fiend - Widow,Vocals,11.033,11.725
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Triviul feat. The Fiend - Widow,Instrumental,5.776,6.592
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,We Fell From The Sky - Not You,Vocals,7.147,7.836
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,We Fell From The Sky - Not You,Instrumental,11.258,12.532
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Zeno - Signs,Vocals,9.789,11.176
+UVR-MDX-NET-Inst_HQ_3,musdb7_phone,Zeno - Signs,Instrumental,9.572,10.664
+SmallNN_UnetMask,musdb7,Al James - Schoolboy Facination,Vocals,4.018,4.102
+SmallNN_UnetMask,musdb7,Al James - Schoolboy Facination,Instrumental,5.134,5.031
+SmallNN_UnetMask,musdb7,AM Contra - Heart Peripheral,Vocals,4.883,4.414
+SmallNN_UnetMask,musdb7,AM Contra - Heart Peripheral,Instrumental,8.606,9.001
+SmallNN_UnetMask,musdb7,Angels In Amplifiers - I'm Alright,Vocals,6.193,6.181
+SmallNN_UnetMask,musdb7,Angels In Amplifiers - I'm Alright,Instrumental,8.330,8.001
+SmallNN_UnetMask,musdb7,Arise - Run Run Run,Vocals,1.001,0.977
+SmallNN_UnetMask,musdb7,Arise - Run Run Run,Instrumental,9.416,9.519
+SmallNN_UnetMask,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Vocals,2.482,1.694
+SmallNN_UnetMask,musdb7,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,9.265,10.601
+SmallNN_UnetMask,musdb7,BKS - Bulldozer,Vocals,2.588,2.592
+SmallNN_UnetMask,musdb7,BKS - Bulldozer,Instrumental,8.621,9.346
+SmallNN_UnetMask,musdb7,BKS - Too Much,Vocals,4.658,4.781
+SmallNN_UnetMask,musdb7,BKS - Too Much,Instrumental,8.043,8.416
+SmallNN_UnetMask,musdb7,Bobby Nobody - Stitch Up,Vocals,4.299,4.609
+SmallNN_UnetMask,musdb7,Bobby Nobody - Stitch Up,Instrumental,9.873,10.460
+SmallNN_UnetMask,musdb7,Buitraker - Revo X,Vocals,0.510,1.247
+SmallNN_UnetMask,musdb7,Buitraker - Revo X,Instrumental,8.874,9.199
+SmallNN_UnetMask,musdb7,Carlos Gonzalez - A Place For Us,Vocals,3.695,3.603
+SmallNN_UnetMask,musdb7,Carlos Gonzalez - A Place For Us,Instrumental,3.677,3.611
+SmallNN_UnetMask,musdb7,Cristina Vane - So Easy,Vocals,8.234,8.283
+SmallNN_UnetMask,musdb7,Cristina Vane - So Easy,Instrumental,13.223,13.335
+SmallNN_UnetMask,musdb7,Detsky Sad - Walkie Talkie,Vocals,4.230,5.050
+SmallNN_UnetMask,musdb7,Detsky Sad - Walkie Talkie,Instrumental,6.117,7.101
+SmallNN_UnetMask,musdb7,Enda Reilly - Cur An Long Ag Seol,Vocals,5.203,4.819
+SmallNN_UnetMask,musdb7,Enda Reilly - Cur An Long Ag Seol,Instrumental,6.466,5.601
+SmallNN_UnetMask,musdb7,Forkupines - Semantics,Vocals,5.448,5.294
+SmallNN_UnetMask,musdb7,Forkupines - Semantics,Instrumental,8.691,9.681
+SmallNN_UnetMask,musdb7,Georgia Wonder - Siren,Vocals,1.455,1.049
+SmallNN_UnetMask,musdb7,Georgia Wonder - Siren,Instrumental,4.836,4.047
+SmallNN_UnetMask,musdb7,Girls Under Glass - We Feel Alright,Vocals,2.497,2.642
+SmallNN_UnetMask,musdb7,Girls Under Glass - We Feel Alright,Instrumental,7.031,7.000
+SmallNN_UnetMask,musdb7,Hollow Ground - Ill Fate,Vocals,3.819,4.482
+SmallNN_UnetMask,musdb7,Hollow Ground - Ill Fate,Instrumental,10.466,10.717
+SmallNN_UnetMask,musdb7,James Elder & Mark M Thompson - The English Actor,Vocals,4.295,4.419
+SmallNN_UnetMask,musdb7,James Elder & Mark M Thompson - The English Actor,Instrumental,6.683,6.932
+SmallNN_UnetMask,musdb7,Juliet's Rescue - Heartbeats,Vocals,7.532,7.854
+SmallNN_UnetMask,musdb7,Juliet's Rescue - Heartbeats,Instrumental,14.146,14.369
+SmallNN_UnetMask,musdb7,Little Chicago's Finest - My Own,Vocals,1.811,1.698
+SmallNN_UnetMask,musdb7,Little Chicago's Finest - My Own,Instrumental,6.736,6.614
+SmallNN_UnetMask,musdb7,Louis Cressy Band - Good Time,Vocals,3.403,4.569
+SmallNN_UnetMask,musdb7,Louis Cressy Band - Good Time,Instrumental,9.405,9.808
+SmallNN_UnetMask,musdb7,Lyndsey Ollard - Catching Up,Vocals,9.900,8.458
+SmallNN_UnetMask,musdb7,Lyndsey Ollard - Catching Up,Instrumental,10.848,11.272
+SmallNN_UnetMask,musdb7,M.E.R.C. Music - Knockout,Vocals,3.961,4.596
+SmallNN_UnetMask,musdb7,M.E.R.C. Music - Knockout,Instrumental,6.648,6.567
+SmallNN_UnetMask,musdb7,Moosmusic - Big Dummy Shake,Vocals,5.896,7.470
+SmallNN_UnetMask,musdb7,Moosmusic - Big Dummy Shake,Instrumental,8.932,10.404
+SmallNN_UnetMask,musdb7,Motor Tapes - Shore,Vocals,-9.180,-9.233
+SmallNN_UnetMask,musdb7,Motor Tapes - Shore,Instrumental,2.120,2.149
+SmallNN_UnetMask,musdb7,Mu - Too Bright,Vocals,7.665,7.930
+SmallNN_UnetMask,musdb7,Mu - Too Bright,Instrumental,11.119,11.041
+SmallNN_UnetMask,musdb7,Nerve 9 - Pray For The Rain,Vocals,7.054,7.024
+SmallNN_UnetMask,musdb7,Nerve 9 - Pray For The Rain,Instrumental,7.283,8.166
+SmallNN_UnetMask,musdb7,PR - Happy Daze,Vocals,-10.026,-21.674
+SmallNN_UnetMask,musdb7,PR - Happy Daze,Instrumental,12.001,18.633
+SmallNN_UnetMask,musdb7,PR - Oh No,Vocals,-2.884,-1.139
+SmallNN_UnetMask,musdb7,PR - Oh No,Instrumental,19.294,25.331
+SmallNN_UnetMask,musdb7,Punkdisco - Oral Hygiene,Vocals,5.285,5.161
+SmallNN_UnetMask,musdb7,Punkdisco - Oral Hygiene,Instrumental,11.929,11.637
+SmallNN_UnetMask,musdb7,Raft Monk - Tiring,Vocals,2.702,2.585
+SmallNN_UnetMask,musdb7,Raft Monk - Tiring,Instrumental,8.034,7.877
+SmallNN_UnetMask,musdb7,Sambasevam Shanmugam - Kaathaadi,Vocals,8.027,7.609
+SmallNN_UnetMask,musdb7,Sambasevam Shanmugam - Kaathaadi,Instrumental,9.881,11.745
+SmallNN_UnetMask,musdb7,Secretariat - Borderline,Vocals,2.847,3.512
+SmallNN_UnetMask,musdb7,Secretariat - Borderline,Instrumental,5.370,4.806
+SmallNN_UnetMask,musdb7,Secretariat - Over The Top,Vocals,5.196,6.067
+SmallNN_UnetMask,musdb7,Secretariat - Over The Top,Instrumental,11.833,12.359
+SmallNN_UnetMask,musdb7,Side Effects Project - Sing With Me,Vocals,6.575,5.999
+SmallNN_UnetMask,musdb7,Side Effects Project - Sing With Me,Instrumental,8.987,8.985
+SmallNN_UnetMask,musdb7,Signe Jakobsen - What Have You Done To Me,Vocals,7.206,7.753
+SmallNN_UnetMask,musdb7,Signe Jakobsen - What Have You Done To Me,Instrumental,10.556,11.816
+SmallNN_UnetMask,musdb7,Skelpolu - Resurrection,Vocals,0.535,0.575
+SmallNN_UnetMask,musdb7,Skelpolu - Resurrection,Instrumental,5.813,6.378
+SmallNN_UnetMask,musdb7,Speak Softly - Broken Man,Vocals,2.382,2.545
+SmallNN_UnetMask,musdb7,Speak Softly - Broken Man,Instrumental,12.039,12.108
+SmallNN_UnetMask,musdb7,Speak Softly - Like Horses,Vocals,2.709,2.208
+SmallNN_UnetMask,musdb7,Speak Softly - Like Horses,Instrumental,7.718,7.863
+SmallNN_UnetMask,musdb7,The Doppler Shift - Atrophy,Vocals,4.312,4.014
+SmallNN_UnetMask,musdb7,The Doppler Shift - Atrophy,Instrumental,8.955,8.622
+SmallNN_UnetMask,musdb7,The Easton Ellises (Baumi) - SDRNR,Vocals,3.560,3.257
+SmallNN_UnetMask,musdb7,The Easton Ellises (Baumi) - SDRNR,Instrumental,6.589,6.315
+SmallNN_UnetMask,musdb7,The Easton Ellises - Falcon 69,Vocals,3.593,3.730
+SmallNN_UnetMask,musdb7,The Easton Ellises - Falcon 69,Instrumental,8.044,8.318
+SmallNN_UnetMask,musdb7,The Long Wait - Dark Horses,Vocals,4.040,3.426
+SmallNN_UnetMask,musdb7,The Long Wait - Dark Horses,Instrumental,7.793,7.314
+SmallNN_UnetMask,musdb7,The Mountaineering Club - Mallory,Vocals,3.538,3.915
+SmallNN_UnetMask,musdb7,The Mountaineering Club - Mallory,Instrumental,10.605,10.902
+SmallNN_UnetMask,musdb7,The Sunshine Garcia Band - For I Am The Moon,Vocals,6.522,6.607
+SmallNN_UnetMask,musdb7,The Sunshine Garcia Band - For I Am The Moon,Instrumental,10.481,10.829
+SmallNN_UnetMask,musdb7,Timboz - Pony,Vocals,1.789,1.666
+SmallNN_UnetMask,musdb7,Timboz - Pony,Instrumental,10.641,11.295
+SmallNN_UnetMask,musdb7,Tom McKenzie - Directions,Vocals,4.968,4.313
+SmallNN_UnetMask,musdb7,Tom McKenzie - Directions,Instrumental,13.868,14.057
+SmallNN_UnetMask,musdb7,Triviul feat. The Fiend - Widow,Vocals,7.914,7.972
+SmallNN_UnetMask,musdb7,Triviul feat. The Fiend - Widow,Instrumental,7.484,7.590
+SmallNN_UnetMask,musdb7,We Fell From The Sky - Not You,Vocals,2.406,2.907
+SmallNN_UnetMask,musdb7,We Fell From The Sky - Not You,Instrumental,9.899,10.408
+SmallNN_UnetMask,musdb7,Zeno - Signs,Vocals,5.251,5.109
+SmallNN_UnetMask,musdb7,Zeno - Signs,Instrumental,7.499,7.747
+SmallNN_UnetMask,musdb7_phone,Al James - Schoolboy Facination,Vocals,4.663,5.464
+SmallNN_UnetMask,musdb7_phone,Al James - Schoolboy Facination,Instrumental,2.688,2.315
+SmallNN_UnetMask,musdb7_phone,AM Contra - Heart Peripheral,Vocals,6.391,6.310
+SmallNN_UnetMask,musdb7_phone,AM Contra - Heart Peripheral,Instrumental,-1.519,-1.935
+SmallNN_UnetMask,musdb7_phone,Angels In Amplifiers - I'm Alright,Vocals,7.569,7.367
+SmallNN_UnetMask,musdb7_phone,Angels In Amplifiers - I'm Alright,Instrumental,7.108,6.503
+SmallNN_UnetMask,musdb7_phone,Arise - Run Run Run,Vocals,2.017,1.528
+SmallNN_UnetMask,musdb7_phone,Arise - Run Run Run,Instrumental,4.030,4.506
+SmallNN_UnetMask,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Vocals,2.579,1.399
+SmallNN_UnetMask,musdb7_phone,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,3.401,5.444
+SmallNN_UnetMask,musdb7_phone,BKS - Bulldozer,Vocals,2.664,2.405
+SmallNN_UnetMask,musdb7_phone,BKS - Bulldozer,Instrumental,4.469,4.587
+SmallNN_UnetMask,musdb7_phone,BKS - Too Much,Vocals,7.549,7.111
+SmallNN_UnetMask,musdb7_phone,BKS - Too Much,Instrumental,3.707,4.755
+SmallNN_UnetMask,musdb7_phone,Bobby Nobody - Stitch Up,Vocals,4.533,4.858
+SmallNN_UnetMask,musdb7_phone,Bobby Nobody - Stitch Up,Instrumental,6.446,7.290
+SmallNN_UnetMask,musdb7_phone,Buitraker - Revo X,Vocals,0.857,1.501
+SmallNN_UnetMask,musdb7_phone,Buitraker - Revo X,Instrumental,5.629,5.912
+SmallNN_UnetMask,musdb7_phone,Carlos Gonzalez - A Place For Us,Vocals,4.910,5.125
+SmallNN_UnetMask,musdb7_phone,Carlos Gonzalez - A Place For Us,Instrumental,2.784,2.296
+SmallNN_UnetMask,musdb7_phone,Cristina Vane - So Easy,Vocals,9.333,9.830
+SmallNN_UnetMask,musdb7_phone,Cristina Vane - So Easy,Instrumental,3.065,3.725
+SmallNN_UnetMask,musdb7_phone,Detsky Sad - Walkie Talkie,Vocals,4.364,5.627
+SmallNN_UnetMask,musdb7_phone,Detsky Sad - Walkie Talkie,Instrumental,2.185,3.084
+SmallNN_UnetMask,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Vocals,7.362,7.546
+SmallNN_UnetMask,musdb7_phone,Enda Reilly - Cur An Long Ag Seol,Instrumental,3.934,3.856
+SmallNN_UnetMask,musdb7_phone,Forkupines - Semantics,Vocals,4.035,3.029
+SmallNN_UnetMask,musdb7_phone,Forkupines - Semantics,Instrumental,5.107,5.141
+SmallNN_UnetMask,musdb7_phone,Georgia Wonder - Siren,Vocals,3.042,2.890
+SmallNN_UnetMask,musdb7_phone,Georgia Wonder - Siren,Instrumental,3.523,3.851
+SmallNN_UnetMask,musdb7_phone,Girls Under Glass - We Feel Alright,Vocals,3.147,3.272
+SmallNN_UnetMask,musdb7_phone,Girls Under Glass - We Feel Alright,Instrumental,5.144,5.346
+SmallNN_UnetMask,musdb7_phone,Hollow Ground - Ill Fate,Vocals,4.601,4.635
+SmallNN_UnetMask,musdb7_phone,Hollow Ground - Ill Fate,Instrumental,3.453,3.705
+SmallNN_UnetMask,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Vocals,4.021,4.310
+SmallNN_UnetMask,musdb7_phone,James Elder & Mark M Thompson - The English Actor,Instrumental,4.578,4.653
+SmallNN_UnetMask,musdb7_phone,Juliet's Rescue - Heartbeats,Vocals,6.188,5.508
+SmallNN_UnetMask,musdb7_phone,Juliet's Rescue - Heartbeats,Instrumental,5.105,5.349
+SmallNN_UnetMask,musdb7_phone,Little Chicago's Finest - My Own,Vocals,2.346,2.790
+SmallNN_UnetMask,musdb7_phone,Little Chicago's Finest - My Own,Instrumental,3.692,5.755
+SmallNN_UnetMask,musdb7_phone,Louis Cressy Band - Good Time,Vocals,3.519,4.024
+SmallNN_UnetMask,musdb7_phone,Louis Cressy Band - Good Time,Instrumental,7.580,7.424
+SmallNN_UnetMask,musdb7_phone,Lyndsey Ollard - Catching Up,Vocals,10.046,9.535
+SmallNN_UnetMask,musdb7_phone,Lyndsey Ollard - Catching Up,Instrumental,4.382,4.672
+SmallNN_UnetMask,musdb7_phone,M.E.R.C. Music - Knockout,Vocals,4.099,4.606
+SmallNN_UnetMask,musdb7_phone,M.E.R.C. Music - Knockout,Instrumental,4.564,4.558
+SmallNN_UnetMask,musdb7_phone,Moosmusic - Big Dummy Shake,Vocals,5.894,7.527
+SmallNN_UnetMask,musdb7_phone,Moosmusic - Big Dummy Shake,Instrumental,3.640,3.663
+SmallNN_UnetMask,musdb7_phone,Motor Tapes - Shore,Vocals,-8.333,-8.502
+SmallNN_UnetMask,musdb7_phone,Motor Tapes - Shore,Instrumental,1.202,1.235
+SmallNN_UnetMask,musdb7_phone,Mu - Too Bright,Vocals,9.821,10.643
+SmallNN_UnetMask,musdb7_phone,Mu - Too Bright,Instrumental,4.864,5.751
+SmallNN_UnetMask,musdb7_phone,Nerve 9 - Pray For The Rain,Vocals,7.171,7.273
+SmallNN_UnetMask,musdb7_phone,Nerve 9 - Pray For The Rain,Instrumental,3.550,3.855
+SmallNN_UnetMask,musdb7_phone,PR - Happy Daze,Vocals,-7.353,-21.280
+SmallNN_UnetMask,musdb7_phone,PR - Happy Daze,Instrumental,6.549,8.278
+SmallNN_UnetMask,musdb7_phone,PR - Oh No,Vocals,-1.414,-1.248
+SmallNN_UnetMask,musdb7_phone,PR - Oh No,Instrumental,12.935,21.018
+SmallNN_UnetMask,musdb7_phone,Punkdisco - Oral Hygiene,Vocals,6.350,6.021
+SmallNN_UnetMask,musdb7_phone,Punkdisco - Oral Hygiene,Instrumental,4.300,3.489
+SmallNN_UnetMask,musdb7_phone,Raft Monk - Tiring,Vocals,2.691,2.694
+SmallNN_UnetMask,musdb7_phone,Raft Monk - Tiring,Instrumental,1.506,1.058
+SmallNN_UnetMask,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Vocals,8.312,7.174
+SmallNN_UnetMask,musdb7_phone,Sambasevam Shanmugam - Kaathaadi,Instrumental,3.898,5.825
+SmallNN_UnetMask,musdb7_phone,Secretariat - Borderline,Vocals,3.311,4.030
+SmallNN_UnetMask,musdb7_phone,Secretariat - Borderline,Instrumental,3.985,3.786
+SmallNN_UnetMask,musdb7_phone,Secretariat - Over The Top,Vocals,6.106,5.935
+SmallNN_UnetMask,musdb7_phone,Secretariat - Over The Top,Instrumental,6.511,6.162
+SmallNN_UnetMask,musdb7_phone,Side Effects Project - Sing With Me,Vocals,7.716,7.829
+SmallNN_UnetMask,musdb7_phone,Side Effects Project - Sing With Me,Instrumental,2.987,3.175
+SmallNN_UnetMask,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Vocals,7.707,8.037
+SmallNN_UnetMask,musdb7_phone,Signe Jakobsen - What Have You Done To Me,Instrumental,7.031,7.896
+SmallNN_UnetMask,musdb7_phone,Skelpolu - Resurrection,Vocals,1.535,0.719
+SmallNN_UnetMask,musdb7_phone,Skelpolu - Resurrection,Instrumental,-0.783,-0.614
+SmallNN_UnetMask,musdb7_phone,Speak Softly - Broken Man,Vocals,2.462,2.674
+SmallNN_UnetMask,musdb7_phone,Speak Softly - Broken Man,Instrumental,6.099,5.737
+SmallNN_UnetMask,musdb7_phone,Speak Softly - Like Horses,Vocals,1.630,1.311
+SmallNN_UnetMask,musdb7_phone,Speak Softly - Like Horses,Instrumental,2.173,2.331
+SmallNN_UnetMask,musdb7_phone,The Doppler Shift - Atrophy,Vocals,5.616,4.972
+SmallNN_UnetMask,musdb7_phone,The Doppler Shift - Atrophy,Instrumental,5.372,4.666
+SmallNN_UnetMask,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Vocals,4.488,4.197
+SmallNN_UnetMask,musdb7_phone,The Easton Ellises (Baumi) - SDRNR,Instrumental,2.771,2.458
+SmallNN_UnetMask,musdb7_phone,The Easton Ellises - Falcon 69,Vocals,3.040,3.067
+SmallNN_UnetMask,musdb7_phone,The Easton Ellises - Falcon 69,Instrumental,5.497,5.852
+SmallNN_UnetMask,musdb7_phone,The Long Wait - Dark Horses,Vocals,4.993,5.736
+SmallNN_UnetMask,musdb7_phone,The Long Wait - Dark Horses,Instrumental,1.574,1.145
+SmallNN_UnetMask,musdb7_phone,The Mountaineering Club - Mallory,Vocals,5.741,5.938
+SmallNN_UnetMask,musdb7_phone,The Mountaineering Club - Mallory,Instrumental,5.006,5.303
+SmallNN_UnetMask,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Vocals,6.793,6.821
+SmallNN_UnetMask,musdb7_phone,The Sunshine Garcia Band - For I Am The Moon,Instrumental,4.678,4.876
+SmallNN_UnetMask,musdb7_phone,Timboz - Pony,Vocals,2.202,1.970
+SmallNN_UnetMask,musdb7_phone,Timboz - Pony,Instrumental,2.115,2.391
+SmallNN_UnetMask,musdb7_phone,Tom McKenzie - Directions,Vocals,4.070,3.524
+SmallNN_UnetMask,musdb7_phone,Tom McKenzie - Directions,Instrumental,8.468,9.017
+SmallNN_UnetMask,musdb7_phone,Triviul feat. The Fiend - Widow,Vocals,7.605,7.701
+SmallNN_UnetMask,musdb7_phone,Triviul feat. The Fiend - Widow,Instrumental,2.348,2.327
+SmallNN_UnetMask,musdb7_phone,We Fell From The Sky - Not You,Vocals,3.195,3.636
+SmallNN_UnetMask,musdb7_phone,We Fell From The Sky - Not You,Instrumental,7.305,7.742
+SmallNN_UnetMask,musdb7_phone,Zeno - Signs,Vocals,5.686,5.670
+SmallNN_UnetMask,musdb7_phone,Zeno - Signs,Instrumental,5.470,5.799

@@ -1,0 +1,13 @@
+{
+  "name": "arch_unet_direct",
+  "architecture": "unet_direct",
+  "dataset": "musdb7",
+  "n_train_songs": 80,
+  "n_parameters": 623780,
+  "best_step": 500,
+  "best_selection_sdr": 4.641,
+  "val_sdr_musdb7": 4.641,
+  "val_sdr_musdb7_phone": 2.471,
+  "initial_selection_sdr": 0.002,
+  "train_time_s": 2434
+}

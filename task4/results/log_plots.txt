@@ -1,0 +1,25 @@
+saved quantization_bits.png
+saved pruning.png
+saved pruning_zip.png
+saved layer_drop.png
+saved distillation_curves.png
+              family              model                            method  test_acc  val_acc   params  nonzero    size_mb     zip_mb  latency_ms  throughput
+           reference             swin_b                    reference fp32  0.920248 0.917228 86846749 86846749 347.557485 319.476622    67.55565   15.471019
+           reference            vit_b16                    reference fp32  0.891980 0.889307 85876325 85876325 343.577199 316.054046    62.90775   17.295987
+unstructured pruning            vit_b16             magnitude pruning 30%  0.882327 0.880000 85876325 60372658 343.577199 235.747446    57.72465   20.299392
+      layer dropping            vit_b16                     8 blocks + KD  0.797426 0.801386 57524837 57524837 230.148143 211.766038    36.63850   31.009612
+      layer dropping            vit_b16                     6 blocks + KD  0.433218 0.436832 43349093 43349093 173.433647 159.654547    27.35085   40.750144
+        quantization            vit_b16                      bf16 weights  0.891980 0.889703 85876325 85876325 171.826735 121.529593    29.83165   38.939540
+unstructured pruning            vit_b16                pruning 30% + int8  0.866386 0.862574 85876398 60372731  89.962727  65.738883    23.08230   53.513513
+        quantization            vit_b16        int8 dynamic (per-channel)  0.876188 0.871089 85876398 84742500  89.962727  79.877089    23.70135   50.867376
+        quantization             swin_b        int8 dynamic (per-channel)  0.918465 0.915842 86846897 85789149  89.685022  79.962699    42.37755   28.976352
+      layer dropping            vit_b16              8 blocks + KD + int8  0.761535 0.764356 57524886 56742334  60.995303  53.998773    15.86005   76.007606
+      layer dropping            vit_b16              6 blocks + KD + int8  0.430000 0.435050 43349130 42744468  46.511623  41.113618    12.08455  103.052977
+        distillation mobilenet_v3_large          mnv3l_kd: distilled fp32  0.835644 0.836634  4355813  4355813  17.526223  16.073584     7.08120  337.347416
+        distillation mobilenet_v3_large          mnv3l_ce: distilled fp32  0.828020 0.821584  4355813  4355813  17.526223  16.076440     7.04440  333.972752
+        distillation mobilenet_v3_small          mnv3s_kd: distilled fp32  0.733960 0.749901  1633493  1633493   6.615447   6.045493     4.07060 1450.582726
+        distillation mobilenet_v3_large mnv3l_kd: distilled + int8 static  0.744703 0.749109  4336597  4263064   4.816159   3.937248    15.05320  178.051681
+        distillation mobilenet_v3_large mnv3l_ce: distilled + int8 static  0.759406 0.753861  4336597  4263238   4.816159   3.940647    15.04935  140.759140
+        distillation mobilenet_v3_small mnv3s_kd: distilled + int8 static  0.033020 0.030297  1624358  1592604   1.927659   1.544331     9.47160  315.801108
+saved tradeoff_size.png
+saved tradeoff_latency.png

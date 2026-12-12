@@ -1,0 +1,12 @@
+vit_b16
+    class 0: accuracy 1.00 on 10 train images
+    class 16: accuracy 1.00 on 10 train images
+    class 17: accuracy 1.00 on 10 train images
+    class 100: accuracy 1.00 on 10 train images
+  -> {'model': 'vit_b16', 'method': 'reference fp32', 'val_acc': 0.8893, 'test_acc': 0.892, 'params': 85876325, 'nonzero': 85876325, 'size_mb': 343.5772, 'zip_mb': 316.054, 'latency_ms': 62.9077, 'throughput': 17.296, 'eval_seconds': 1882.453}
+swin_b
+    class 0: accuracy 0.90 on 10 train images
+    class 16: accuracy 1.00 on 10 train images
+    class 17: accuracy 1.00 on 10 train images
+    class 100: accuracy 1.00 on 10 train images
+  -> {'model': 'swin_b', 'method': 'reference fp32', 'val_acc': 0.9172, 'test_acc': 0.9202, 'params': 86846749, 'nonzero': 86846749, 'size_mb': 347.5575, 'zip_mb': 319.4766, 'latency_ms': 67.5556, 'throughput': 15.471, 'eval_seconds': 1806.8234}

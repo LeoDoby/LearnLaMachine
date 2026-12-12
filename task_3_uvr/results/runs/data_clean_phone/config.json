@@ -1,0 +1,22 @@
+{
+  "name": "data_clean_phone",
+  "architecture": "unet_mask",
+  "width": 16,
+  "depth": 4,
+  "levels": 3,
+  "dataset": "both",
+  "n_train_clips": null,
+  "steps": 600,
+  "batch_size": 8,
+  "lr": 0.001,
+  "crop_frames": 64,
+  "remix": true,
+  "gain": false,
+  "channel_swap": false,
+  "eval_every": 100,
+  "log_every": 10,
+  "seed": 0,
+  "threads": 11,
+  "export": false,
+  "notes": {}
+}

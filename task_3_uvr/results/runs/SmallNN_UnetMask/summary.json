@@ -1,0 +1,14 @@
+{
+  "name": "SmallNN_UnetMask",
+  "architecture": "unet_mask",
+  "dataset": "both",
+  "n_train_songs": 80,
+  "n_parameters": 623458,
+  "best_step": 1900,
+  "best_selection_sdr": 4.707,
+  "val_sdr_musdb7": 4.795,
+  "val_sdr_musdb7_phone": 4.619,
+  "initial_selection_sdr": 2.328,
+  "train_time_s": 4890,
+  "onnx": "C:\\Users\\AdamLesage\\Documents\\Perso\\G-AIA-900-PAR-9-1-machinelearning-9\\task_3_uvr\\ultimatevocalremovergui\\models\\MDX_Net_Models\\SmallNN_UnetMask.onnx"
+}

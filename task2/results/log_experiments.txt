@@ -1,0 +1,14 @@
+
+=== data_pipeline: 3 configs x 3 seeds
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=0 ->   8.12s (acc=0.9701, epochs=0.92, data=0.04s, eval=2.86s)
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=1 ->   9.85s (acc=0.9711, epochs=1.08, data=0.04s, eval=3.72s)
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=2 ->   9.87s (acc=0.9711, epochs=1.08, data=0.04s, eval=3.73s)
+cnn_course     adam         lr=0.001    bs=32    dataloader_w4 fp32          scale       constant thr=0  seed=0 ->  11.24s (acc=0.9701, epochs=0.92, data=0.04s, eval=3.04s)
+cnn_course     adam         lr=0.001    bs=32    dataloader_w4 fp32          scale       constant thr=0  seed=1 ->  14.64s (acc=0.9722, epochs=1.41, data=0.04s, eval=4.78s)
+cnn_course     adam         lr=0.001    bs=32    dataloader_w4 fp32          scale       constant thr=0  seed=2 ->  11.57s (acc=0.9707, epochs=1.08, data=0.03s, eval=3.60s)
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=0 ->   8.65s (acc=0.9713, epochs=1.08, data=0.04s, eval=3.60s)
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=1 ->   8.92s (acc=0.9732, epochs=1.08, data=0.04s, eval=3.60s)
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=2 ->   8.32s (acc=0.9701, epochs=1.00, data=0.04s, eval=3.14s)
+
+=== batch_size_lr: 35 configs x 3 seeds
+cnn_course     adam         lr=0.0003   bs=16    tensor        fp32          scale       constant thr=0  seed=0 ->  14.61s (acc=0.9704, epochs=1.66, data=0.03s, eval=4.92s)

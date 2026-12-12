@@ -1,0 +1,21 @@
+{
+  "name": "ft_lr_1e-6",
+  "base_model": "UVR-MDX-NET-Inst_HQ_3",
+  "dataset": "musdb7_phone",
+  "lr": 1e-06,
+  "freeze": "none",
+  "n_train_songs": 80,
+  "n_parameters": 16675876,
+  "n_trained": 16675876,
+  "best_step": 0,
+  "best_selection_sdr": 8.708,
+  "val_instr_musdb7": 14.838,
+  "val_vocals_musdb7": 11.036,
+  "val_instr_musdb7_phone": 8.708,
+  "val_vocals_musdb7_phone": 10.64,
+  "base_val_instr_musdb7": 14.838,
+  "base_val_vocals_musdb7": 11.036,
+  "base_val_instr_musdb7_phone": 8.708,
+  "base_val_vocals_musdb7_phone": 10.64,
+  "train_time_s": 5340
+}

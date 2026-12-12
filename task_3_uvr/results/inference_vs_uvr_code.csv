@@ -1,0 +1,205 @@
+model,song,stem,same_length,max_difference
+Benchmark_CentreChannel,Al James - Schoolboy Facination,Vocals,True,0.0
+Benchmark_CentreChannel,Al James - Schoolboy Facination,Instrumental,True,0.0
+Benchmark_CentreChannel,AM Contra - Heart Peripheral,Vocals,True,0.0
+Benchmark_CentreChannel,AM Contra - Heart Peripheral,Instrumental,True,0.0
+Benchmark_CentreChannel,Angels In Amplifiers - I'm Alright,Vocals,True,0.0
+Benchmark_CentreChannel,Angels In Amplifiers - I'm Alright,Instrumental,True,0.0
+Benchmark_CentreChannel,Arise - Run Run Run,Vocals,True,0.0
+Benchmark_CentreChannel,Arise - Run Run Run,Instrumental,True,0.0
+Benchmark_CentreChannel,Ben Carrigan - We'll Talk About It All Tonight,Vocals,True,0.0
+Benchmark_CentreChannel,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,True,0.0
+Benchmark_CentreChannel,BKS - Bulldozer,Vocals,True,0.0
+Benchmark_CentreChannel,BKS - Bulldozer,Instrumental,True,0.0
+Benchmark_CentreChannel,BKS - Too Much,Vocals,True,0.0
+Benchmark_CentreChannel,BKS - Too Much,Instrumental,True,0.0
+Benchmark_CentreChannel,Bobby Nobody - Stitch Up,Vocals,True,0.0
+Benchmark_CentreChannel,Bobby Nobody - Stitch Up,Instrumental,True,0.0
+Benchmark_CentreChannel,Buitraker - Revo X,Vocals,True,0.0
+Benchmark_CentreChannel,Buitraker - Revo X,Instrumental,True,0.0
+Benchmark_CentreChannel,Carlos Gonzalez - A Place For Us,Vocals,True,0.0
+Benchmark_CentreChannel,Carlos Gonzalez - A Place For Us,Instrumental,True,0.0
+Benchmark_CentreChannel,Cristina Vane - So Easy,Vocals,True,0.0
+Benchmark_CentreChannel,Cristina Vane - So Easy,Instrumental,True,0.0
+Benchmark_CentreChannel,Detsky Sad - Walkie Talkie,Vocals,True,0.0
+Benchmark_CentreChannel,Detsky Sad - Walkie Talkie,Instrumental,True,0.0
+Benchmark_CentreChannel,Enda Reilly - Cur An Long Ag Seol,Vocals,True,0.0
+Benchmark_CentreChannel,Enda Reilly - Cur An Long Ag Seol,Instrumental,True,0.0
+Benchmark_CentreChannel,Forkupines - Semantics,Vocals,True,0.0
+Benchmark_CentreChannel,Forkupines - Semantics,Instrumental,True,0.0
+Benchmark_CentreChannel,Georgia Wonder - Siren,Vocals,True,0.0
+Benchmark_CentreChannel,Georgia Wonder - Siren,Instrumental,True,0.0
+Benchmark_CentreChannel,Girls Under Glass - We Feel Alright,Vocals,True,0.0
+Benchmark_CentreChannel,Girls Under Glass - We Feel Alright,Instrumental,True,0.0
+Benchmark_CentreChannel,Hollow Ground - Ill Fate,Vocals,True,0.0
+Benchmark_CentreChannel,Hollow Ground - Ill Fate,Instrumental,True,0.0
+Benchmark_CentreChannel,James Elder & Mark M Thompson - The English Actor,Vocals,True,0.0
+Benchmark_CentreChannel,James Elder & Mark M Thompson - The English Actor,Instrumental,True,0.0
+Benchmark_CentreChannel,Juliet's Rescue - Heartbeats,Vocals,True,0.0
+Benchmark_CentreChannel,Juliet's Rescue - Heartbeats,Instrumental,True,0.0
+Benchmark_CentreChannel,Little Chicago's Finest - My Own,Vocals,True,0.0
+Benchmark_CentreChannel,Little Chicago's Finest - My Own,Instrumental,True,0.0
+Benchmark_CentreChannel,Louis Cressy Band - Good Time,Vocals,True,0.0
+Benchmark_CentreChannel,Louis Cressy Band - Good Time,Instrumental,True,0.0
+Benchmark_CentreChannel,Lyndsey Ollard - Catching Up,Vocals,True,0.0
+Benchmark_CentreChannel,Lyndsey Ollard - Catching Up,Instrumental,True,0.0
+Benchmark_CentreChannel,M.E.R.C. Music - Knockout,Vocals,True,0.0
+Benchmark_CentreChannel,M.E.R.C. Music - Knockout,Instrumental,True,0.0
+Benchmark_CentreChannel,Moosmusic - Big Dummy Shake,Vocals,True,0.0
+Benchmark_CentreChannel,Moosmusic - Big Dummy Shake,Instrumental,True,0.0
+Benchmark_CentreChannel,Motor Tapes - Shore,Vocals,True,0.0
+Benchmark_CentreChannel,Motor Tapes - Shore,Instrumental,True,0.0
+Benchmark_CentreChannel,Mu - Too Bright,Vocals,True,0.0
+Benchmark_CentreChannel,Mu - Too Bright,Instrumental,True,0.0
+Benchmark_CentreChannel,Nerve 9 - Pray For The Rain,Vocals,True,0.0
+Benchmark_CentreChannel,Nerve 9 - Pray For The Rain,Instrumental,True,0.0
+Benchmark_CentreChannel,PR - Happy Daze,Vocals,True,0.0
+Benchmark_CentreChannel,PR - Happy Daze,Instrumental,True,0.0
+Benchmark_CentreChannel,PR - Oh No,Vocals,True,0.0
+Benchmark_CentreChannel,PR - Oh No,Instrumental,True,0.0
+Benchmark_CentreChannel,Punkdisco - Oral Hygiene,Vocals,True,0.0
+Benchmark_CentreChannel,Punkdisco - Oral Hygiene,Instrumental,True,0.0
+Benchmark_CentreChannel,Raft Monk - Tiring,Vocals,True,0.0
+Benchmark_CentreChannel,Raft Monk - Tiring,Instrumental,True,0.0
+Benchmark_CentreChannel,Sambasevam Shanmugam - Kaathaadi,Vocals,True,0.0
+Benchmark_CentreChannel,Sambasevam Shanmugam - Kaathaadi,Instrumental,True,0.0
+Benchmark_CentreChannel,Secretariat - Borderline,Vocals,True,0.0
+Benchmark_CentreChannel,Secretariat - Borderline,Instrumental,True,0.0
+Benchmark_CentreChannel,Secretariat - Over The Top,Vocals,True,0.0
+Benchmark_CentreChannel,Secretariat - Over The Top,Instrumental,True,0.0
+Benchmark_CentreChannel,Side Effects Project - Sing With Me,Vocals,True,0.0
+Benchmark_CentreChannel,Side Effects Project - Sing With Me,Instrumental,True,0.0
+Benchmark_CentreChannel,Signe Jakobsen - What Have You Done To Me,Vocals,True,0.0
+Benchmark_CentreChannel,Signe Jakobsen - What Have You Done To Me,Instrumental,True,0.0
+Benchmark_CentreChannel,Skelpolu - Resurrection,Vocals,True,0.0
+Benchmark_CentreChannel,Skelpolu - Resurrection,Instrumental,True,0.0
+Benchmark_CentreChannel,Speak Softly - Broken Man,Vocals,True,0.0
+Benchmark_CentreChannel,Speak Softly - Broken Man,Instrumental,True,0.0
+Benchmark_CentreChannel,Speak Softly - Like Horses,Vocals,True,0.0
+Benchmark_CentreChannel,Speak Softly - Like Horses,Instrumental,True,0.0
+Benchmark_CentreChannel,The Doppler Shift - Atrophy,Vocals,True,0.0
+Benchmark_CentreChannel,The Doppler Shift - Atrophy,Instrumental,True,0.0
+Benchmark_CentreChannel,The Easton Ellises (Baumi) - SDRNR,Vocals,True,0.0
+Benchmark_CentreChannel,The Easton Ellises (Baumi) - SDRNR,Instrumental,True,0.0
+Benchmark_CentreChannel,The Easton Ellises - Falcon 69,Vocals,True,0.0
+Benchmark_CentreChannel,The Easton Ellises - Falcon 69,Instrumental,True,0.0
+Benchmark_CentreChannel,The Long Wait - Dark Horses,Vocals,True,0.0
+Benchmark_CentreChannel,The Long Wait - Dark Horses,Instrumental,True,0.0
+Benchmark_CentreChannel,The Mountaineering Club - Mallory,Vocals,True,0.0
+Benchmark_CentreChannel,The Mountaineering Club - Mallory,Instrumental,True,0.0
+Benchmark_CentreChannel,The Sunshine Garcia Band - For I Am The Moon,Vocals,True,0.0
+Benchmark_CentreChannel,The Sunshine Garcia Band - For I Am The Moon,Instrumental,True,0.0
+Benchmark_CentreChannel,Timboz - Pony,Vocals,True,0.0
+Benchmark_CentreChannel,Timboz - Pony,Instrumental,True,0.0
+Benchmark_CentreChannel,Tom McKenzie - Directions,Vocals,True,0.0
+Benchmark_CentreChannel,Tom McKenzie - Directions,Instrumental,True,0.0
+Benchmark_CentreChannel,Triviul feat. The Fiend - Widow,Vocals,True,0.0
+Benchmark_CentreChannel,Triviul feat. The Fiend - Widow,Instrumental,True,0.0
+Benchmark_CentreChannel,We Fell From The Sky - Not You,Vocals,True,0.0
+Benchmark_CentreChannel,We Fell From The Sky - Not You,Instrumental,True,0.0
+Benchmark_CentreChannel,Zeno - Signs,Vocals,True,0.0
+Benchmark_CentreChannel,Zeno - Signs,Instrumental,True,0.0
+Benchmark_CentreChannel,8 clips joined (54 s),Vocals,True,0.0
+Benchmark_CentreChannel,8 clips joined (54 s),Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Al James - Schoolboy Facination,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Al James - Schoolboy Facination,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,AM Contra - Heart Peripheral,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,AM Contra - Heart Peripheral,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Angels In Amplifiers - I'm Alright,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Angels In Amplifiers - I'm Alright,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Arise - Run Run Run,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Arise - Run Run Run,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Ben Carrigan - We'll Talk About It All Tonight,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Ben Carrigan - We'll Talk About It All Tonight,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,BKS - Bulldozer,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,BKS - Bulldozer,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,BKS - Too Much,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,BKS - Too Much,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Bobby Nobody - Stitch Up,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Bobby Nobody - Stitch Up,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Buitraker - Revo X,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Buitraker - Revo X,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Carlos Gonzalez - A Place For Us,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Carlos Gonzalez - A Place For Us,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Cristina Vane - So Easy,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Cristina Vane - So Easy,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Detsky Sad - Walkie Talkie,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Detsky Sad - Walkie Talkie,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Enda Reilly - Cur An Long Ag Seol,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Enda Reilly - Cur An Long Ag Seol,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Forkupines - Semantics,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Forkupines - Semantics,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Georgia Wonder - Siren,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Georgia Wonder - Siren,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Girls Under Glass - We Feel Alright,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Girls Under Glass - We Feel Alright,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Hollow Ground - Ill Fate,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Hollow Ground - Ill Fate,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,James Elder & Mark M Thompson - The English Actor,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,James Elder & Mark M Thompson - The English Actor,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Juliet's Rescue - Heartbeats,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Juliet's Rescue - Heartbeats,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Little Chicago's Finest - My Own,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Little Chicago's Finest - My Own,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Louis Cressy Band - Good Time,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Louis Cressy Band - Good Time,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Lyndsey Ollard - Catching Up,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Lyndsey Ollard - Catching Up,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,M.E.R.C. Music - Knockout,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,M.E.R.C. Music - Knockout,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Moosmusic - Big Dummy Shake,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Moosmusic - Big Dummy Shake,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Motor Tapes - Shore,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Motor Tapes - Shore,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Mu - Too Bright,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Mu - Too Bright,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Nerve 9 - Pray For The Rain,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Nerve 9 - Pray For The Rain,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,PR - Happy Daze,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,PR - Happy Daze,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,PR - Oh No,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,PR - Oh No,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Punkdisco - Oral Hygiene,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Punkdisco - Oral Hygiene,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Raft Monk - Tiring,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Raft Monk - Tiring,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Sambasevam Shanmugam - Kaathaadi,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Sambasevam Shanmugam - Kaathaadi,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Secretariat - Borderline,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Secretariat - Borderline,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Secretariat - Over The Top,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Secretariat - Over The Top,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Side Effects Project - Sing With Me,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Side Effects Project - Sing With Me,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Signe Jakobsen - What Have You Done To Me,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Signe Jakobsen - What Have You Done To Me,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Skelpolu - Resurrection,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Skelpolu - Resurrection,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Speak Softly - Broken Man,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Speak Softly - Broken Man,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Speak Softly - Like Horses,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Speak Softly - Like Horses,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Doppler Shift - Atrophy,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Doppler Shift - Atrophy,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Easton Ellises (Baumi) - SDRNR,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Easton Ellises (Baumi) - SDRNR,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Easton Ellises - Falcon 69,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Easton Ellises - Falcon 69,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Long Wait - Dark Horses,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Long Wait - Dark Horses,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Mountaineering Club - Mallory,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Mountaineering Club - Mallory,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Sunshine Garcia Band - For I Am The Moon,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,The Sunshine Garcia Band - For I Am The Moon,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Timboz - Pony,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Timboz - Pony,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Tom McKenzie - Directions,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Tom McKenzie - Directions,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Triviul feat. The Fiend - Widow,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Triviul feat. The Fiend - Widow,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,We Fell From The Sky - Not You,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,We Fell From The Sky - Not You,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Zeno - Signs,Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,Zeno - Signs,Vocals,True,0.0
+UVR-MDX-NET-Inst_HQ_3,8 clips joined (54 s),Instrumental,True,0.0
+UVR-MDX-NET-Inst_HQ_3,8 clips joined (54 s),Vocals,True,0.0

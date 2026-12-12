@@ -1,0 +1,28 @@
+
+=== _tmp_0: 1 configs x 5 seeds
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=0 ->   8.41s (acc=0.9701, epochs=0.92, data=0.04s, eval=2.88s)
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=1 ->  10.35s (acc=0.9711, epochs=1.08, data=0.04s, eval=3.80s)
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=2 ->  10.98s (acc=0.9711, epochs=1.08, data=0.04s, eval=3.91s)
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=3 ->  12.54s (acc=0.9747, epochs=1.25, data=0.04s, eval=4.44s)
+cnn_course     adam         lr=0.001    bs=32    dataloader    fp32          scale       constant thr=0  seed=4 ->  11.54s (acc=0.9707, epochs=1.08, data=0.04s, eval=4.10s)
+
+=== _tmp_1: 1 configs x 5 seeds
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=0 ->  10.43s (acc=0.9713, epochs=1.08, data=0.04s, eval=3.86s)
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=1 ->  10.38s (acc=0.9732, epochs=1.08, data=0.04s, eval=3.91s)
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=2 ->   8.88s (acc=0.9701, epochs=1.00, data=0.04s, eval=3.22s)
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=3 ->   9.42s (acc=0.9708, epochs=1.00, data=0.04s, eval=3.33s)
+cnn_course     adam         lr=0.001    bs=32    tensor        fp32          scale       constant thr=0  seed=4 ->  10.87s (acc=0.9709, epochs=1.16, data=0.04s, eval=4.16s)
+
+=== _tmp_2: 1 configs x 5 seeds
+cnn_course_bn  adam         lr=0.003    bs=128   tensor        fp32          standardize constant thr=16 seed=0 ->   3.79s (acc=0.9704, epochs=0.25, data=0.09s, eval=0.83s)
+cnn_course_bn  adam         lr=0.003    bs=128   tensor        fp32          standardize constant thr=16 seed=1 ->   2.84s (acc=0.9709, epochs=0.25, data=0.09s, eval=0.82s)
+cnn_course_bn  adam         lr=0.003    bs=128   tensor        fp32          standardize constant thr=16 seed=2 ->   4.03s (acc=0.9712, epochs=0.25, data=0.09s, eval=0.87s)
+cnn_course_bn  adam         lr=0.003    bs=128   tensor        fp32          standardize constant thr=16 seed=3 ->   3.01s (acc=0.9713, epochs=0.25, data=0.10s, eval=0.77s)
+cnn_course_bn  adam         lr=0.003    bs=128   tensor        fp32          standardize constant thr=16 seed=4 ->   2.69s (acc=0.9705, epochs=0.25, data=0.10s, eval=0.82s)
+
+=== _tmp_3: 1 configs x 5 seeds
+mlp_128_bn     sgd_momentum lr=0.3      bs=128   tensor        fp32          standardize constant thr=16 seed=0 ->   0.46s (acc=0.9713, epochs=0.83, data=0.09s, eval=0.03s)
+mlp_128_bn     sgd_momentum lr=0.3      bs=128   tensor        fp32          standardize constant thr=16 seed=1 ->   0.50s (acc=0.9704, epochs=1.00, data=0.08s, eval=0.03s)
+mlp_128_bn     sgd_momentum lr=0.3      bs=128   tensor        fp32          standardize constant thr=16 seed=2 ->   0.66s (acc=0.9721, epochs=1.33, data=0.08s, eval=0.06s)
+mlp_128_bn     sgd_momentum lr=0.3      bs=128   tensor        fp32          standardize constant thr=16 seed=3 ->   0.58s (acc=0.9729, epochs=1.16, data=0.08s, eval=0.04s)
+mlp_128_bn     sgd_momentum lr=0.3      bs=128   tensor        fp32          standardize constant thr=16 seed=4 ->   0.56s (acc=0.9711, epochs=1.00, data=0.09s, eval=0.04s)

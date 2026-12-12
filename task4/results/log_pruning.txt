@@ -1,0 +1,29 @@
+magnitude pruning, sparsity 0.0
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.0, 'val_acc': 0.8895, 'test_acc': nan, 'params': 85876325, 'nonzero': 85876325, 'size_mb': 343.5772, 'zip_mb': 316.054, 'eval_seconds': 146.3938}
+magnitude pruning, sparsity 0.1
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.1, 'val_acc': 0.8889, 'test_acc': nan, 'params': 85876325, 'nonzero': 77375103, 'size_mb': 343.5772, 'zip_mb': 291.434, 'eval_seconds': 149.1147}
+magnitude pruning, sparsity 0.2
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.2, 'val_acc': 0.8863, 'test_acc': nan, 'params': 85876325, 'nonzero': 68873880, 'size_mb': 343.5772, 'zip_mb': 264.1941, 'eval_seconds': 146.64}
+magnitude pruning, sparsity 0.3
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.3, 'val_acc': 0.8796, 'test_acc': nan, 'params': 85876325, 'nonzero': 60372658, 'size_mb': 343.5772, 'zip_mb': 235.7474, 'eval_seconds': 149.6598}
+magnitude pruning, sparsity 0.4
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.4, 'val_acc': 0.8556, 'test_acc': nan, 'params': 85876325, 'nonzero': 51871432, 'size_mb': 343.5772, 'zip_mb': 206.8707, 'eval_seconds': 147.4508}
+magnitude pruning, sparsity 0.5
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.5, 'val_acc': 0.7644, 'test_acc': nan, 'params': 85876325, 'nonzero': 43370212, 'size_mb': 343.5772, 'zip_mb': 177.6518, 'eval_seconds': 147.6273}
+magnitude pruning, sparsity 0.6
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.6, 'val_acc': 0.3206, 'test_acc': nan, 'params': 85876325, 'nonzero': 34868988, 'size_mb': 343.5772, 'zip_mb': 147.6022, 'eval_seconds': 148.2425}
+magnitude pruning, sparsity 0.7
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.7, 'val_acc': 0.0141, 'test_acc': nan, 'params': 85876325, 'nonzero': 26367764, 'size_mb': 343.5772, 'zip_mb': 117.1199, 'eval_seconds': 147.3691}
+magnitude pruning, sparsity 0.8
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.8, 'val_acc': 0.0103, 'test_acc': nan, 'params': 85876325, 'nonzero': 17866546, 'size_mb': 343.5772, 'zip_mb': 85.6028, 'eval_seconds': 147.5704}
+magnitude pruning, sparsity 0.9
+  -> {'model': 'vit_b16', 'criterion': 'magnitude', 'sparsity': 0.9, 'val_acc': 0.0093, 'test_acc': nan, 'params': 85876325, 'nonzero': 9365324, 'size_mb': 343.5772, 'zip_mb': 52.4352, 'eval_seconds': 145.2609}
+random pruning, sparsity 0.1
+  -> {'model': 'vit_b16', 'criterion': 'random', 'sparsity': 0.1, 'val_acc': 0.8115, 'test_acc': nan, 'params': 85876325, 'nonzero': 77372885, 'size_mb': 343.5772, 'zip_mb': 295.2474, 'eval_seconds': 147.584}
+random pruning, sparsity 0.3
+  -> {'model': 'vit_b16', 'criterion': 'random', 'sparsity': 0.3, 'val_acc': 0.0133, 'test_acc': nan, 'params': 85876325, 'nonzero': 60374871, 'size_mb': 343.5772, 'zip_mb': 243.9148, 'eval_seconds': 147.6868}
+random pruning, sparsity 0.5
+  -> {'model': 'vit_b16', 'criterion': 'random', 'sparsity': 0.5, 'val_acc': 0.0115, 'test_acc': nan, 'params': 85876325, 'nonzero': 43378256, 'size_mb': 343.5772, 'zip_mb': 185.1835, 'eval_seconds': 147.39}
+selected sparsity 0.3 (validation accuracy within 1 point of 0.8895)
+  -> {'model': 'vit_b16', 'method': 'magnitude pruning 30%', 'val_acc': 0.88, 'test_acc': 0.8823, 'params': 85876325, 'nonzero': 60372658, 'size_mb': 343.5772, 'zip_mb': 235.7474, 'latency_ms': 57.7246, 'throughput': 20.2994, 'eval_seconds': 1357.6335}
+  -> {'model': 'vit_b16', 'method': 'pruning 30% + int8', 'val_acc': 0.8626, 'test_acc': 0.8664, 'params': 85876398, 'nonzero': 60372731, 'size_mb': 89.9627, 'zip_mb': 65.7389, 'latency_ms': 23.0823, 'throughput': 53.5135, 'eval_seconds': 525.41}

@@ -1,0 +1,13 @@
+{
+  "name": "aug_gain_swap",
+  "architecture": "unet_mask",
+  "dataset": "musdb7",
+  "n_train_songs": 80,
+  "n_parameters": 623458,
+  "best_step": 300,
+  "best_selection_sdr": 5.241,
+  "val_sdr_musdb7": 5.241,
+  "val_sdr_musdb7_phone": 4.355,
+  "initial_selection_sdr": 1.229,
+  "train_time_s": 2535
+}

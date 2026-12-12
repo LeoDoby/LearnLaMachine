@@ -1,0 +1,6 @@
+mnv3l_kd
+  -> {'model': 'mnv3l_kd', 'arch': 'mobilenet_v3_large', 'alpha': 0.9, 'T': 4.0, 'epochs': 4, 'lr': 0.001, 'eval_size': 192, 'method': 'distilled + bf16', 'val_acc': 0.8376, 'test_acc': 0.8342, 'params': 4355813, 'nonzero': 4355813, 'size_mb': 8.8169, 'zip_mb': 6.2475, 'latency_ms': 8.9155, 'throughput': 694.6329, 'eval_seconds': 41.6923}
+mnv3l_ce
+  -> {'model': 'mnv3l_ce', 'arch': 'mobilenet_v3_large', 'alpha': 0.0, 'T': 1.0, 'epochs': 4, 'lr': 0.001, 'eval_size': 192, 'method': 'distilled + bf16', 'val_acc': 0.8196, 'test_acc': 0.8269, 'params': 4355813, 'nonzero': 4355813, 'size_mb': 8.8169, 'zip_mb': 6.248, 'latency_ms': 9.1714, 'throughput': 650.3219, 'eval_seconds': 41.78}
+mnv3s_kd
+  -> {'model': 'mnv3s_kd', 'arch': 'mobilenet_v3_small', 'alpha': 0.9, 'T': 4.0, 'epochs': 4, 'lr': 0.001, 'eval_size': 192, 'method': 'distilled + bf16', 'val_acc': 0.7509, 'test_acc': 0.7392, 'params': 1633493, 'nonzero': 1633457, 'size_mb': 3.3499, 'zip_mb': 2.3633, 'latency_ms': 6.8233, 'throughput': 1865.4106, 'eval_seconds': 19.3561}

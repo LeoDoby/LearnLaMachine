@@ -1,0 +1,13 @@
+{
+  "name": "arch_conv_mask",
+  "architecture": "conv_mask",
+  "dataset": "musdb7",
+  "n_train_songs": 80,
+  "n_parameters": 7442,
+  "best_step": 0,
+  "best_selection_sdr": 1.036,
+  "val_sdr_musdb7": 1.036,
+  "val_sdr_musdb7_phone": 3.501,
+  "initial_selection_sdr": 1.036,
+  "train_time_s": 485
+}

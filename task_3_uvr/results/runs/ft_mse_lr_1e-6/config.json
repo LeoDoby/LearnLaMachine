@@ -1,0 +1,22 @@
+{
+  "name": "ft_mse_lr_1e-6",
+  "base_model": "UVR-MDX-NET-Inst_HQ_3",
+  "dataset": "musdb7_phone",
+  "n_train_clips": null,
+  "steps": 300,
+  "batch_size": 4,
+  "lr": 1e-06,
+  "crop_frames": 64,
+  "remix": true,
+  "gain": false,
+  "channel_swap": false,
+  "freeze": "none",
+  "loss": "mse",
+  "eval_every": 50,
+  "log_every": 5,
+  "seed": 0,
+  "threads": 11,
+  "export": false,
+  "notes": {},
+  "kind": "finetune"
+}

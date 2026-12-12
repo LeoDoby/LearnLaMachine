@@ -1,0 +1,13 @@
+{
+  "name": "data_clean_phone",
+  "architecture": "unet_mask",
+  "dataset": "both",
+  "n_train_songs": 80,
+  "n_parameters": 623458,
+  "best_step": 500,
+  "best_selection_sdr": 4.874,
+  "val_sdr_musdb7": 5.306,
+  "val_sdr_musdb7_phone": 4.442,
+  "initial_selection_sdr": 2.328,
+  "train_time_s": 2101
+}

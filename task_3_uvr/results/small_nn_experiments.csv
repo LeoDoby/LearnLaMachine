@@ -1,0 +1,11 @@
+group,run,change,architecture,dataset,n_train_songs,n_parameters,best_step,val_sdr_musdb7,val_sdr_musdb7_phone,initial_selection_sdr,train_time_s
+ref,ref,reference,unet_mask,musdb7,80,623458,500,4.251,3.126,1.229,3038
+arch,arch_conv_mask,--architecture conv_mask,conv_mask,musdb7,80,7442,0,1.036,3.501,1.036,485
+arch,arch_unet_w8,--width 8,unet_mask,musdb7,80,156594,100,3.93,3.89,1.481,2159
+arch,arch_unet_direct,--architecture unet_direct,unet_direct,musdb7,80,623780,500,4.641,2.471,0.002,2434
+aug,aug_none,--no-remix,unet_mask,musdb7,80,623458,600,4.686,4.066,1.229,2437
+aug,aug_gain_swap,--gain --channel-swap,unet_mask,musdb7,80,623458,300,5.241,4.355,1.229,2535
+data,data_10_songs,--n-train-clips 10,unet_mask,musdb7,10,623458,600,4.309,4.111,1.229,2575
+data,data_30_songs,--n-train-clips 30,unet_mask,musdb7,30,623458,200,4.253,4.242,1.229,2465
+data,data_phone,--dataset musdb7_phone,unet_mask,musdb7_phone,80,623458,600,1.895,4.629,3.427,2393
+data,data_clean_phone,--dataset both,unet_mask,both,80,623458,500,5.306,4.442,2.328,2101
